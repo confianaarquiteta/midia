@@ -47,7 +47,8 @@ def rev(txt):
     return f"""<div style="background:#fff;border-radius:22px;padding:40px 44px;margin-bottom:40px;box-shadow:0 4px 18px rgba(59,42,34,.08)">
 <div style="color:#A55A41;font-size:34px;letter-spacing:4px">★★★★★</div>
 <div style="font-size:44px;line-height:1.3;margin-top:14px">“{txt}”</div></div>"""
-ARTS["oculos-feed-3"], ARTS["oculos-feed-4"] = page(1080, 1350, f"""
+PROD = ARTS.pop("oculos-feed-3")
+ARTS["oculos-feed-3"] = page(1080, 1350, f"""
 <div class="abs h" style="left:72px;top:90px;font-size:68px;width:940px">Quem comprou, aprovou</div>
 <div class="abs" style="left:72px;top:190px;font-size:30px;color:#5a4a42">Nota 4,8 com mais de mil opiniões</div>
 <div class="abs" style="left:72px;right:72px;top:300px">
@@ -56,7 +57,18 @@ ARTS["oculos-feed-3"], ARTS["oculos-feed-4"] = page(1080, 1350, f"""
 {rev("Amei. Apaixonada. Bem como queria. Leve, lindo demais.")}
 </div>
 <div class="abs" style="right:40px;bottom:24px;font-size:22px;opacity:.8">#publi · Avaliações do anúncio no Mercado Livre</div>
-"""), ARTS["oculos-feed-3"]
+""")
+ARTS["oculos-feed-4"] = page(1080, 1350, f"""
+<div class="abs h" style="left:72px;top:90px;font-size:68px;width:940px">E tem mais…</div>
+<div class="abs" style="left:72px;right:72px;top:220px">
+{rev("Ele combina com tudo, super versátil, amei.")}
+{rev("Fiel à descrição, muito lindo.")}
+{rev("Superou as expectativas.")}
+{rev("Eu ameiii, adorei o formato, fica super bonitinho no rosto, e parece resistente. Pelo preço vale muito a pena.")}
+</div>
+<div class="abs" style="right:40px;bottom:24px;font-size:22px;opacity:.8">#publi · Avaliações do anúncio no Mercado Livre</div>
+""")
+ARTS["oculos-feed-5"] = PROD
 async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch()
