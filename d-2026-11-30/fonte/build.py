@@ -59,56 +59,30 @@ ARTS["21h-papel-feed-2"] = page(1080, 1350, f"""
 <div class="abs w" style="right:40px;bottom:24px;font-size:22px;opacity:.9">{CRED}</div>
 """)
 
-# ---------- 18h30 CRESCIMENTO: cores ----------
-def sw(nome, marca, hexc, dark=False):
-    return f"""<div style="display:flex;align-items:center;gap:30px;margin-bottom:26px">
-<div style="width:150px;height:150px;border-radius:20px;background:{hexc};box-shadow:inset 0 0 0 2px rgba(59,42,34,.12)"></div>
-<div><div class="h" style="font-size:46px">{nome}</div><div style="font-size:28px;color:#6b5a52;margin-top:6px">{marca}</div></div></div>"""
-NOTE = '<div class="abs" style="left:72px;bottom:60px;font-size:24px;color:#6b5a52">Tons aproximados. Confira no leque da marca.</div>'
+# ---------- 18h30 CRESCIMENTO: neutros 2026 (Suvinil, RGB oficial) ----------
+def sw(nome, cod, rgb):
+    return f"""<div style="width:440px;margin:0 0 34px 0">
+<div style="width:440px;height:230px;border-radius:18px;background:rgb({rgb});box-shadow:inset 0 0 0 2px rgba(59,42,34,.10)"></div>
+<div class="h" style="font-size:40px;margin-top:14px">{nome}</div><div style="font-size:24px;color:#6b5a52;margin-top:4px">Suvinil · {cod}</div></div>"""
 ARTS["18h30-crescimento-1"] = page(1080, 1350, """
 <div class="abs" style="inset:0;background:url(c-capa.jpg) center/cover"></div>
 <div class="abs" style="left:72px;top:64px"><span class="pill pt">CORES DA ARQUI</span></div>
-<div class="abs h" style="left:72px;top:140px;font-size:66px;width:620px">Os neutros que marcaram 2026<br><span style="font-size:52px">(e o que vem em 2027)</span></div>
-<div class="abs" style="right:40px;bottom:22px;font-size:22px;color:#3B2A22;opacity:.8">Foto: Jakob Owens / Unsplash</div>
+<div class="abs h" style="left:72px;top:150px;font-size:76px;width:760px">Os neutros<br>queridinhos de 2026</div>
+<div class="abs" style="right:60px;bottom:90px;display:flex;align-items:center;gap:18px;background:#A55A41;color:#F3EDE4;border-radius:60px;padding:22px 40px;font-weight:600;font-size:38px">Arrasta pro lado <span style="font-size:52px;line-height:1">→</span></div>
+<div class="abs" style="left:40px;bottom:22px;font-size:22px;color:#3B2A22;opacity:.8">Foto: Jakob Owens / Unsplash</div>
 """)
-ARTS["18h30-crescimento-2"] = page(1080, 1350, """
-<div class="abs num" style="left:72px;top:150px;font-size:120px">2026</div>
-<div class="abs h" style="left:72px;top:330px;font-size:76px;width:930px">O cinza saiu de cena</div>
-<div class="abs" style="left:72px;top:470px;font-size:42px;line-height:1.4;width:900px;color:#4a3a32">Os neutros quentes, com fundo bege suave, tomaram o lugar do cinza frio nas paredes. A casa fica mais acolhedora e a luz, mais bonita.</div>
-<div class="abs" style="left:72px;bottom:70px;width:120px;height:6px;background:#6F7C5E"></div>
-""")
-ARTS["18h30-crescimento-3"] = page(1080, 1350, f"""
-<div class="abs h" style="left:72px;top:80px;font-size:66px;width:930px">Os off-whites queridinhos</div>
-<div class="abs" style="left:72px;top:230px">
-{sw("Alabaster","Sherwin-Williams · SW 7008","#EDEAE0")}
-{sw("Algodão Egípcio","Coral","#EEE6D6")}
-{sw("Sambaqui","Suvinil","#E4DBC8")}
-{sw("Espuma de Baunilha","Suvinil","#F0E5CC")}
-{sw("Papel de Arroz","Sherwin-Williams","#E6DFCF")}
-</div>{NOTE}
-""")
-ARTS["18h30-crescimento-4"] = page(1080, 1350, f"""
-<div class="abs h" style="left:72px;top:80px;font-size:66px;width:930px">Neutro com mais personalidade</div>
-<div class="abs" style="left:72px;top:250px">{sw("Cáqui Universal","Sherwin-Williams · cor do ano 2026","#B6A385")}</div>
-<div class="abs" style="left:72px;top:470px;font-size:40px;line-height:1.4;width:900px;color:#4a3a32">Tons de areia e argila, terrosos e verdes acinzentados também cresceram em 2026: são neutros que aquecem sem pesar.</div>
-{NOTE}
-""")
-ARTS["18h30-crescimento-5"] = page(1080, 1350, f"""
-<div class="abs h" style="left:72px;top:80px;font-size:66px;width:930px">E 2027 promete…</div>
-<div class="abs" style="left:72px;top:190px;font-size:30px;color:#6b5a52">As cores do ano 2027 das marcas</div>
-<div class="abs" style="left:72px;top:270px">
-{sw("Pedra Natural","Coral","#A6AB96")}
-{sw("Aipo","Sherwin-Williams","#B8B78A")}
-{sw("Sol da Meia-Noite","Suvinil","#6E6270")}
-{sw("Redon","Lukscolor","#2F5A4B")}
-</div>{NOTE}
-""")
-ARTS["18h30-crescimento-6"] = page(1080, 1350, """
-<div class="abs h" style="left:72px;top:250px;font-size:74px;width:960px;white-space:nowrap;color:#F3EDE4">Neutro não é sem graça.</div>
-<div class="abs" style="left:72px;top:500px;font-size:44px;line-height:1.38;width:900px;color:#F3EDE4">O segredo está na textura: linho, madeira e palha deixam qualquer parede neutra acolhedora.</div>
-<div class="abs" style="left:72px;bottom:150px;font-size:42px;font-weight:600;color:#F3EDE4">Salva pra quando for pintar 🤎</div>
-<div class="abs" style="left:72px;bottom:70px;font-size:26px;color:#F3EDE4;opacity:.85">Beijo da Arqui · @confianaarquiteta</div>
-""", bgc="#A55A41")
+ARTS["18h30-crescimento-2"] = page(1080, 1350, f"""
+<div class="abs h" style="left:72px;top:60px;font-size:60px;width:940px">Os neutros em alta em 2026</div>
+<div class="abs" style="left:72px;top:200px;width:940px;display:flex;flex-wrap:wrap;justify-content:space-between">
+{sw("Ouro Branco","A162","218,216,208")}
+{sw("Algodão Egípcio","F100","234,227,213")}
+{sw("Papel Picado","B148","216,211,202")}
+{sw("Crômio","B161","209,208,202")}
+{sw("Broto de Feijão","B165","208,202,193")}
+{sw("Ovelha","C164","197,191,179")}
+</div>
+<div class="abs" style="left:72px;bottom:44px;font-size:22px;color:#6b5a52;width:940px">Cores pelo RGB oficial da Suvinil. Na tela o tom pode variar.</div>
+""", bgc="#fff")
 
 async def main():
     async with async_playwright() as p:

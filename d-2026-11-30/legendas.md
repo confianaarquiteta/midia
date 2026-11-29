@@ -22,21 +22,12 @@ Beijo da Arqui 🤎
 
 #jogodepanelas #panelasantiaderentes #cozinha #casadecorada #decoracao #DicaDaArqui #confianaarquiteta
 
-## 18h30 · Carrossel 6 slides · Crescimento (segunda): "Os neutros que marcaram 2026 (e o que vem em 2027)" (18h30-crescimento-1 a 6)
-Sem #publi. Capa: Jakob Owens / Unsplash. Fontes: minhasaladecorada.com.br (cores do ano 2026 e off-whites 2026); cores do ano 2027 conforme posts anteriores (Suvinil, Coral, Sherwin-Williams, Lukscolor). Hex aproximados, com aviso no slide.
-Áudio sugerido: instrumental calmo em alta no app.
+## 18h30 · Carrossel 2 slides · Crescimento (segunda): neutros em alta em 2026 (18h30-crescimento-1 capa com seta "Arrasta pro lado"; 18h30-crescimento-2 fundo branco com 6 cores)
+Sem #publi. Capa: Jakob Owens / Unsplash. Legenda da Maira.
+Cores (Suvinil, código e RGB oficiais do site suvinil.com.br): Ouro Branco A162 (218,216,208), Algodão Egípcio F100 (234,227,213), Papel Picado B148 (216,211,202), Crômio B161 (209,208,202), Broto de Feijão B165 (208,202,193), Ovelha C164 (197,191,179).
+Base da lista: pesquisa da Maira (Google, "neutros da Suvinil em alta em 2026") + ranking de cores Suvinil mais vendidas da loja Mafesa Tintas (Crômio, Papel Picado, Broto de Feijão, Algodão Egípcio; publicado em 05/2025). Não há ranking oficial de vendas de 2026 publicado pelas marcas.
 
-Antes de escolher a cor da sua parede, olha só o que marcou 2026… e o que vem por aí em 2027 🤎
-
-Arrasta pro lado: os off-whites queridinhos, um neutro com mais personalidade e as cores do ano 2027 das marcas.
-
-Minha opinião: neutro não é sem graça. Com textura (linho, madeira, palha), ele deixa a casa acolhedora e não cansa nunca.
-
-Salva pra quando for pintar 🤎
-
-Beijo da Arqui 🤎
-
-#coresdetinta #tendencias2027 #offwhite #decoracao #arquitetura #DicaDaArqui #confianaarquiteta
+Confira as tintas neutras mais usadas em 2026. Qual o seu preferido? Salva pra quando for pintar 🤎
 
 ## 21h · Carrossel 2 fotos · Papel de parede adesivo madeira Bondu, Carvalho, 10 m (21h-papel-feed-1, 2)
 Link (da Maira): https://meli.la/2ZpsYFX · em 29/11: de R$ 54,90 por R$ 34,03 o rolo (38% off) · 4,7 (4.229 opiniões), +10 mil vendidos, 1º em Papéis de Parede · ganhos 20% · loja oficial Bondu
