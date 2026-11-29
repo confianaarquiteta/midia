@@ -14,7 +14,7 @@ Esse é o Ecoglide, da Tuut:
 -revestimento cerâmico antiaderente, sem PFOA e PTFE
 -serve em todo tipo de fogão, inclusive indução
 
-E hoje está com 47% de desconto.
+E hoje ele sai por R$ 359,90 (o preço pode mudar).
 
 Comenta QUERO que eu te mando o link
 

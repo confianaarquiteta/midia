@@ -25,10 +25,11 @@ BIG = "display:inline-block;background:#A55A41;color:#F3EDE4;border-radius:16px;
 
 # ---------- 12h PANELAS ----------
 ARTS["12h-panelas-feed-1"] = page(1080, 1350, f"""
-<div class="abs" style="left:0;top:340px;width:1080px;height:1010px;background:url(p-cena.jpg) center/cover"></div>
-<div class="abs" style="left:72px;top:44px"><span class="pill">APROVADO PELA ARQUI</span></div>
-<div class="abs h" style="left:72px;top:118px;font-size:60px;width:960px;white-space:nowrap">Panela de todo dia, mas bonita</div>
-<div class="abs" style="left:72px;top:205px"><span style="{BIG}">47% off hoje</span></div>
+<div class="abs" style="inset:0;background:url(p-cena-full.jpg) 40% top/cover"></div>
+<div class="abs" style="left:0;right:0;top:0;height:560px;background:linear-gradient(rgba(20,35,45,.70),rgba(20,35,45,0))"></div>
+<div class="abs" style="left:72px;top:56px"><span class="pill">APROVADO PELA ARQUI</span></div>
+<div class="abs h w" style="left:72px;top:134px;font-size:62px;width:960px;white-space:nowrap">Panela de todo dia, mas bonita</div>
+<div class="abs" style="left:72px;top:226px"><span style="{BIG}">Hoje por R$ 359,90</span></div>
 <div class="abs w" style="right:40px;bottom:24px;font-size:22px;opacity:.92;text-shadow:0 1px 6px rgba(0,0,0,.4)">{CRED}</div>
 """)
 ARTS["12h-panelas-feed-2"] = page(1080, 1350, f"""
