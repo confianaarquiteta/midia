@@ -59,40 +59,27 @@ ARTS["21h-papel-feed-2"] = page(1080, 1350, f"""
 <div class="abs w" style="right:40px;bottom:24px;font-size:22px;opacity:.9">{CRED}</div>
 """)
 
-# ---------- 18h30 CRESCIMENTO: neutros 2026 (Suvinil, RGB oficial) ----------
+# ---------- 18h30 CRESCIMENTO: tintas neutras 2026 (Suvinil, RGB oficial + simulações do site Suvinil) ----------
+CORES=[("Ouro Branco","A162","218,216,208","s-ouro"),("Algodão Egípcio","F100","234,227,213","s-algodao"),("Papel Picado","B148","216,211,202","s-papel"),("Crômio","B161","209,208,202","s-cromio"),("Broto de Feijão","B165","208,202,193","s-broto"),("Ovelha","C164","197,191,179","s-ovelha")]
 def sw(nome, cod, rgb):
-    return f"""<div style="width:440px;margin:0 0 34px 0">
-<div style="width:440px;height:230px;border-radius:18px;background:rgb({rgb});box-shadow:inset 0 0 0 2px rgba(59,42,34,.10)"></div>
-<div class="h" style="font-size:40px;margin-top:14px">{nome}</div><div style="font-size:24px;color:#6b5a52;margin-top:4px">Suvinil · {cod}</div></div>"""
-ARTS["18h30-crescimento-1"] = page(1080, 1350, """
-<div class="abs" style="inset:0;background:url(c-capa.jpg) center/cover"></div>
-<div class="abs" style="left:72px;top:64px"><span class="pill pt">CORES DA ARQUI</span></div>
-<div class="abs h" style="left:72px;top:150px;font-size:76px;width:760px">Os neutros<br>queridinhos de 2026</div>
-<div class="abs" style="right:60px;bottom:90px;display:flex;align-items:center;gap:18px;background:#A55A41;color:#F3EDE4;border-radius:60px;padding:22px 40px;font-weight:600;font-size:38px">Arrasta pro lado <span style="font-size:52px;line-height:1">→</span></div>
-<div class="abs" style="left:40px;bottom:22px;font-size:22px;color:#3B2A22;opacity:.8">Foto: Jakob Owens / Unsplash</div>
-""")
-ARTS["18h30-crescimento-2"] = page(1080, 1350, """
-<div class="abs h" style="left:0;right:0;top:70px;text-align:center;font-size:70px;letter-spacing:1px">Queridinhas de 2026 <span style="color:#A55A41">♡</span></div>
-<div class="abs" style="left:0;right:0;top:170px;text-align:center;font-size:28px;color:#6b5a52">Tintas neutras Suvinil</div>
-<div class="abs" style="left:60px;right:60px;top:240px;display:flex;flex-wrap:wrap;justify-content:space-between"><div style="position:relative;width:465px;height:236px;background:rgb(234,227,213);border-radius:6px;margin-bottom:26px">
-<div style="position:absolute;left:30px;width:245px;top:50%;transform:translateY(-50%);color:#3B2A22"><div style="font-size:36px;font-weight:500;line-height:1.12">Algodão Egípcio</div><div style="font-size:22px;opacity:.75;margin-top:6px">F100</div></div>
-<div style="position:absolute;right:26px;top:50%;transform:translateY(-50%);width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffffff,#c9c9c9 55%,#9d9d9d);box-shadow:0 4px 10px rgba(0,0,0,.18)"><div style="position:absolute;inset:14px;border-radius:50%;background:rgb(234,227,213);box-shadow:inset 0 2px 6px rgba(0,0,0,.18)"></div></div></div><div style="position:relative;width:465px;height:236px;background:rgb(218,216,208);border-radius:6px;margin-bottom:26px">
-<div style="position:absolute;left:30px;width:245px;top:50%;transform:translateY(-50%);color:#3B2A22"><div style="font-size:36px;font-weight:500;line-height:1.12">Ouro Branco</div><div style="font-size:22px;opacity:.75;margin-top:6px">A162</div></div>
-<div style="position:absolute;right:26px;top:50%;transform:translateY(-50%);width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffffff,#c9c9c9 55%,#9d9d9d);box-shadow:0 4px 10px rgba(0,0,0,.18)"><div style="position:absolute;inset:14px;border-radius:50%;background:rgb(218,216,208);box-shadow:inset 0 2px 6px rgba(0,0,0,.18)"></div></div></div><div style="position:relative;width:465px;height:236px;background:rgb(217,216,207);border-radius:6px;margin-bottom:26px">
-<div style="position:absolute;left:30px;width:245px;top:50%;transform:translateY(-50%);color:#3B2A22"><div style="font-size:36px;font-weight:500;line-height:1.12">Espuma Gelada</div><div style="font-size:22px;opacity:.75;margin-top:6px">A146</div></div>
-<div style="position:absolute;right:26px;top:50%;transform:translateY(-50%);width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffffff,#c9c9c9 55%,#9d9d9d);box-shadow:0 4px 10px rgba(0,0,0,.18)"><div style="position:absolute;inset:14px;border-radius:50%;background:rgb(217,216,207);box-shadow:inset 0 2px 6px rgba(0,0,0,.18)"></div></div></div><div style="position:relative;width:465px;height:236px;background:rgb(216,211,202);border-radius:6px;margin-bottom:26px">
-<div style="position:absolute;left:30px;width:245px;top:50%;transform:translateY(-50%);color:#3B2A22"><div style="font-size:36px;font-weight:500;line-height:1.12">Papel Picado</div><div style="font-size:22px;opacity:.75;margin-top:6px">B148</div></div>
-<div style="position:absolute;right:26px;top:50%;transform:translateY(-50%);width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffffff,#c9c9c9 55%,#9d9d9d);box-shadow:0 4px 10px rgba(0,0,0,.18)"><div style="position:absolute;inset:14px;border-radius:50%;background:rgb(216,211,202);box-shadow:inset 0 2px 6px rgba(0,0,0,.18)"></div></div></div><div style="position:relative;width:465px;height:236px;background:rgb(209,208,202);border-radius:6px;margin-bottom:26px">
-<div style="position:absolute;left:30px;width:245px;top:50%;transform:translateY(-50%);color:#3B2A22"><div style="font-size:36px;font-weight:500;line-height:1.12">Crômio</div><div style="font-size:22px;opacity:.75;margin-top:6px">B161</div></div>
-<div style="position:absolute;right:26px;top:50%;transform:translateY(-50%);width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffffff,#c9c9c9 55%,#9d9d9d);box-shadow:0 4px 10px rgba(0,0,0,.18)"><div style="position:absolute;inset:14px;border-radius:50%;background:rgb(209,208,202);box-shadow:inset 0 2px 6px rgba(0,0,0,.18)"></div></div></div><div style="position:relative;width:465px;height:236px;background:rgb(208,202,193);border-radius:6px;margin-bottom:26px">
-<div style="position:absolute;left:30px;width:245px;top:50%;transform:translateY(-50%);color:#3B2A22"><div style="font-size:36px;font-weight:500;line-height:1.12">Broto de Feijão</div><div style="font-size:22px;opacity:.75;margin-top:6px">B165</div></div>
-<div style="position:absolute;right:26px;top:50%;transform:translateY(-50%);width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffffff,#c9c9c9 55%,#9d9d9d);box-shadow:0 4px 10px rgba(0,0,0,.18)"><div style="position:absolute;inset:14px;border-radius:50%;background:rgb(208,202,193);box-shadow:inset 0 2px 6px rgba(0,0,0,.18)"></div></div></div><div style="position:relative;width:465px;height:236px;background:rgb(197,191,179);border-radius:6px;margin-bottom:26px">
-<div style="position:absolute;left:30px;width:245px;top:50%;transform:translateY(-50%);color:#3B2A22"><div style="font-size:36px;font-weight:500;line-height:1.12">Ovelha</div><div style="font-size:22px;opacity:.75;margin-top:6px">C164</div></div>
-<div style="position:absolute;right:26px;top:50%;transform:translateY(-50%);width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffffff,#c9c9c9 55%,#9d9d9d);box-shadow:0 4px 10px rgba(0,0,0,.18)"><div style="position:absolute;inset:14px;border-radius:50%;background:rgb(197,191,179);box-shadow:inset 0 2px 6px rgba(0,0,0,.18)"></div></div></div><div style="position:relative;width:465px;height:236px;background:rgb(162,162,157);border-radius:6px;margin-bottom:26px">
-<div style="position:absolute;left:30px;width:245px;top:50%;transform:translateY(-50%);color:#fff"><div style="font-size:36px;font-weight:500;line-height:1.12">Elefante</div><div style="font-size:22px;opacity:.75;margin-top:6px">D161</div></div>
-<div style="position:absolute;right:26px;top:50%;transform:translateY(-50%);width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffffff,#c9c9c9 55%,#9d9d9d);box-shadow:0 4px 10px rgba(0,0,0,.18)"><div style="position:absolute;inset:14px;border-radius:50%;background:rgb(162,162,157);box-shadow:inset 0 2px 6px rgba(0,0,0,.18)"></div></div></div></div>
-<div class="abs" style="left:0;right:0;bottom:36px;text-align:center;font-size:22px;color:#6b5a52">Cores pelo RGB oficial da Suvinil. Na tela o tom pode variar. · @confianaarquiteta</div>
+    return f"""<div style="width:440px;margin:0 0 26px 0">
+<div style="width:440px;height:200px;border-radius:18px;background:rgb({rgb});box-shadow:inset 0 0 0 2px rgba(59,42,34,.10)"></div>
+<div class="h" style="font-size:38px;margin-top:12px">{nome}</div><div style="font-size:24px;color:#6b5a52;margin-top:2px">Suvinil · {cod}</div></div>"""
+grid="".join(sw(n,c,r) for n,c,r,_ in CORES)
+ARTS["18h30-crescimento-1"] = page(1080, 1350, f"""
+<div class="abs h" style="left:72px;top:56px;font-size:58px;width:940px;line-height:1.1">As cores de tinta neutras<br>mais usadas em 2026</div>
+<div class="abs" style="left:72px;top:230px;width:940px;display:flex;flex-wrap:wrap;justify-content:space-between">{grid}</div>
+<div class="abs" style="right:60px;bottom:40px;display:flex;align-items:center;gap:16px;background:#A55A41;color:#F3EDE4;border-radius:60px;padding:16px 34px;font-weight:600;font-size:32px">Veja aplicadas <span style="font-size:44px;line-height:1">→</span></div>
+<div class="abs" style="left:72px;bottom:52px;font-size:20px;color:#6b5a52;width:520px">Cores pelo RGB oficial da Suvinil.<br>Na tela o tom pode variar.</div>
 """, bgc="#fff")
+for i,(n,c,r,f) in enumerate(CORES, start=2):
+    ARTS[f"18h30-crescimento-{i}"] = page(1080, 1350, f"""
+<div class="abs" style="inset:0;background:url({f}.jpg) center/cover"></div>
+<div class="abs" style="left:48px;bottom:56px;display:flex;align-items:center;gap:24px;background:rgba(255,255,255,.92);border-radius:20px;padding:22px 34px 22px 22px;box-shadow:0 6px 20px rgba(0,0,0,.12)">
+<div style="width:96px;height:96px;border-radius:14px;background:rgb({r});box-shadow:inset 0 0 0 2px rgba(59,42,34,.12)"></div>
+<div><div class="h" style="font-size:46px">{n}</div><div style="font-size:24px;color:#6b5a52;margin-top:4px">Suvinil · {c}</div></div></div>
+<div class="abs" style="right:36px;bottom:20px;font-size:20px;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.5)">Simulação: Suvinil</div>
+""")
 
 async def main():
     async with async_playwright() as p:
