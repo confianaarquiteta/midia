@@ -26,16 +26,37 @@ ARTS["oculos-feed-1"] = page(1080, 1350, f"""
 <div class="abs" style="inset:0;background:url(o-modelo.jpg) center 30%/cover"></div>
 <div class="abs" style="left:0;right:0;top:0;height:460px;background:linear-gradient(rgba(30,20,15,.62),rgba(30,20,15,0))"></div>
 <div class="abs" style="left:72px;top:56px"><span class="pill">APROVADO PELA ARQUI</span></div>
-<div class="abs h w" style="left:72px;top:134px;font-size:62px;width:960px;white-space:nowrap">O óculos dos dias de sol</div>
+<div class="abs h w" style="left:72px;top:134px;font-size:66px;width:960px;white-space:nowrap">Esse óculos é perfeito…</div>
 <div class="abs" style="left:72px;top:222px"><span style="{BIG}">48% off hoje</span></div>
 <div class="abs w" style="right:40px;bottom:24px;font-size:22px;opacity:.92">{CRED}</div>
 """)
 ARTS["oculos-feed-2"] = page(1080, 1350, f"""
+<div class="abs" style="inset:0;background:url(o-rua.jpg) center 20%/cover"></div>
+<div class="abs" style="left:0;right:0;bottom:0;height:300px;background:linear-gradient(rgba(30,20,15,0),rgba(30,20,15,.55))"></div>
+<div class="abs h w" style="left:72px;bottom:90px;font-size:60px;width:940px">Charme retrô, do café<br>na rua aos dias de sol</div>
+<div class="abs w" style="right:40px;bottom:24px;font-size:22px;opacity:.92">{CRED}</div>
+""")
+ARTS["oculos-feed-3"] = page(1080, 1350, f"""
 <div class="abs" style="inset:0;background:url(o-produto.jpg) center/cover"></div>
 <div class="abs h" style="left:72px;top:110px;font-size:66px;width:940px">Oval, tartaruga<br>e com proteção UV</div>
 <div class="abs" style="left:72px;bottom:70px;font-size:40px;font-weight:600">Comenta QUERO e receba o link 🤎</div>
 <div class="abs" style="right:40px;bottom:24px;font-size:22px;opacity:.8">{CRED}</div>
 """)
+
+def rev(txt):
+    return f"""<div style="background:#fff;border-radius:22px;padding:40px 44px;margin-bottom:40px;box-shadow:0 4px 18px rgba(59,42,34,.08)">
+<div style="color:#A55A41;font-size:34px;letter-spacing:4px">★★★★★</div>
+<div style="font-size:44px;line-height:1.3;margin-top:14px">“{txt}”</div></div>"""
+ARTS["oculos-feed-3"], ARTS["oculos-feed-4"] = page(1080, 1350, f"""
+<div class="abs h" style="left:72px;top:90px;font-size:68px;width:940px">Quem comprou, aprovou</div>
+<div class="abs" style="left:72px;top:190px;font-size:30px;color:#5a4a42">Nota 4,8 com mais de mil opiniões</div>
+<div class="abs" style="left:72px;right:72px;top:300px">
+{rev("Achei lindo exatamente do jeito que eu estava esperando. Maravilhoso.")}
+{rev("Ele é perfeito, confortável, super recomendo.")}
+{rev("Amei. Apaixonada. Bem como queria. Leve, lindo demais.")}
+</div>
+<div class="abs" style="right:40px;bottom:24px;font-size:22px;opacity:.8">#publi · Avaliações do anúncio no Mercado Livre</div>
+"""), ARTS["oculos-feed-3"]
 async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch()

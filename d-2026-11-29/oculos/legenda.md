@@ -1,6 +1,6 @@
 # 29/11/2026 — Óculos de sol oval tartaruga (item da Maira; proposto para 21h, aguarda ok)
 
-Carrossel 2 fotos: oculos-feed-1.jpg, oculos-feed-2.jpg · sem story
+Carrossel 4 slides: oculos-feed-1 (capa "Esse óculos é perfeito…"), 2 (foto da rua), 3 (avaliações reais do anúncio, sem nome nem foto das compradoras), 4 (produto + CTA) · sem story
 Link (da Maira): https://meli.la/2SQsw6N
 R$ 25,65 no Pix ou R$ 27 (de R$ 49,90, 48% off, Black Friday) · 4,8 (1.430 opiniões), +5 mil vendidos · ganhos 31% · vendido por LR MULTSTORE (MercadoLíder), Full
 Não citar: material (acetato x policarbonato), filtro de luz azul, medidas (anúncio se contradiz). Anúncio diz "sem garantia".
