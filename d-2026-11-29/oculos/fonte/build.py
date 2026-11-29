@@ -36,31 +36,17 @@ ARTS["oculos-feed-2"] = page(1080, 1350, f"""
 <div class="abs h w" style="left:72px;bottom:90px;font-size:60px;width:940px">Charme retrô, do café<br>na rua aos dias de sol</div>
 <div class="abs w" style="right:40px;bottom:24px;font-size:22px;opacity:.92">{CRED}</div>
 """)
-ARTS["oculos-feed-3"] = page(1080, 1350, f"""
+PROD = page(1080, 1350, f"""
 <div class="abs" style="inset:0;background:url(o-produto.jpg) center/cover"></div>
 <div class="abs h" style="left:72px;top:110px;font-size:66px;width:940px">Oval, tartaruga<br>e com proteção UV</div>
 <div class="abs" style="left:72px;bottom:70px;font-size:40px;font-weight:600">Comenta QUERO e receba o link 🤎</div>
 <div class="abs" style="right:40px;bottom:24px;font-size:22px;opacity:.8">{CRED}</div>
 """)
-
-def rev(txt):
-    return f"""<div style="background:#fff;border-radius:18px;padding:20px 30px;margin-bottom:18px;box-shadow:0 4px 14px rgba(59,42,34,.07)">
-<div style="color:#A55A41;font-size:24px;letter-spacing:3px">★★★★★</div>
-<div style="font-size:31px;line-height:1.28;margin-top:6px">“{txt}”</div></div>"""
-PROD = ARTS.pop("oculos-feed-3")
-ARTS["oculos-feed-3"] = page(1080, 1350, f"""
-<div class="abs h" style="left:72px;top:60px;font-size:64px;width:940px">Quem comprou, aprovou</div>
-<div class="abs" style="left:72px;top:150px;font-size:28px;color:#5a4a42">Nota 4,8 com mais de mil opiniões</div>
-<div class="abs" style="left:72px;right:72px;top:215px">
-{rev("Achei lindo exatamente do jeito que eu estava esperando. Maravilhoso.")}
-{rev("Ele é perfeito, confortável, super recomendo.")}
-{rev("Amei. Apaixonada. Bem como queria. Leve, lindo demais.")}
-{rev("Ele combina com tudo, super versátil, amei.")}
-{rev("Fiel à descrição, muito lindo.")}
-{rev("Superou as expectativas.")}
-{rev("Eu ameiii, adorei o formato, fica super bonitinho no rosto, e parece resistente. Pelo preço vale muito a pena.")}
-</div>
-<div class="abs" style="right:40px;bottom:20px;font-size:22px;opacity:.8">#publi · Avaliações do anúncio no Mercado Livre</div>
+ARTS["oculos-feed-3"] = page(1080, 1350, """
+<div class="abs h" style="left:72px;top:50px;font-size:64px;width:940px">Quem comprou, aprovou</div>
+<div class="abs" style="left:72px;top:140px;font-size:28px;color:#5a4a42">Nota 4,8 com mais de mil opiniões</div>
+<div class="abs" style="left:0;right:0;top:195px"><div style="width:790px;margin:0 auto 14px;margin-left:60px;transform:rotate(-1.6deg);background:#fff;padding:10px 14px;border-radius:10px;box-shadow:0 8px 22px rgba(59,42,34,.16)"><img src="rev/r0.png" style="width:100%;display:block"></div><div style="width:790px;margin:0 auto 14px;margin-left:200px;transform:rotate(1.2deg);background:#fff;padding:10px 14px;border-radius:10px;box-shadow:0 8px 22px rgba(59,42,34,.16)"><img src="rev/r1.png" style="width:100%;display:block"></div><div style="width:790px;margin:0 auto 14px;margin-left:60px;transform:rotate(-0.8deg);background:#fff;padding:10px 14px;border-radius:10px;box-shadow:0 8px 22px rgba(59,42,34,.16)"><img src="rev/r2.png" style="width:100%;display:block"></div><div style="width:790px;margin:0 auto 14px;margin-left:200px;transform:rotate(1.5deg);background:#fff;padding:10px 14px;border-radius:10px;box-shadow:0 8px 22px rgba(59,42,34,.16)"><img src="rev/r3.png" style="width:100%;display:block"></div><div style="width:790px;margin:0 auto 14px;margin-left:60px;transform:rotate(-1.2deg);background:#fff;padding:10px 14px;border-radius:10px;box-shadow:0 8px 22px rgba(59,42,34,.16)"><img src="rev/r4.png" style="width:100%;display:block"></div><div style="width:790px;margin:0 auto 14px;margin-left:200px;transform:rotate(1.0deg);background:#fff;padding:10px 14px;border-radius:10px;box-shadow:0 8px 22px rgba(59,42,34,.16)"><img src="rev/r5.png" style="width:100%;display:block"></div><div style="width:790px;margin:0 auto 14px;margin-left:60px;transform:rotate(-1.4deg);background:#fff;padding:10px 14px;border-radius:10px;box-shadow:0 8px 22px rgba(59,42,34,.16)"><img src="rev/r6.png" style="width:100%;display:block"></div></div>
+<div class="abs" style="right:40px;bottom:16px;font-size:22px;opacity:.8">#publi · Prints das avaliações do anúncio no Mercado Livre</div>
 """)
 ARTS["oculos-feed-4"] = PROD
 
