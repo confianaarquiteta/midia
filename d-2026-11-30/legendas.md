@@ -1,7 +1,7 @@
 # 30/11/2026 (segunda) — 3 posts de feed, preparados em 29/11 (aguardando ok da Maira)
 Sem stories (Maira, 29/11: "não faça arte pra stories ainda").
 
-## 12h · Carrossel 2 fotos · Jogo de panelas Tuut Ecoglide 10 peças, grafite (12h-panelas-feed-1, 2)
+## 12h · Carrossel 2 fotos · Jogo de panelas Tuut Ecoglide 10 peças (capa: foto limpa + "de R$ 683,88 por R$ 359,90"; slide 2: foto na cozinha + CTA)
 Link (da Maira): https://meli.la/2kgkLQx · em 29/11: de R$ 683,88 por R$ 359,90 (47% off) · 4,8 (15.357 opiniões), +10 mil vendidos, 1º em Jogo de Panelas · ganhos 17%
 Não vai na lava-louças nem no forno (descrição). Cabo de baquelite (não dizer madeira).
 

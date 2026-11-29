@@ -25,19 +25,20 @@ BIG = "display:inline-block;background:#A55A41;color:#F3EDE4;border-radius:16px;
 
 # ---------- 12h PANELAS ----------
 ARTS["12h-panelas-feed-1"] = page(1080, 1350, f"""
-<div class="abs" style="inset:0;background:url(p-cena-full.jpg) 40% top/cover"></div>
-<div class="abs" style="left:0;right:0;top:0;height:560px;background:linear-gradient(rgba(20,35,45,.70),rgba(20,35,45,0))"></div>
+<div class="abs" style="left:40px;right:40px;top:330px;bottom:50px;background:url(p-branco.jpg) center/contain no-repeat"></div>
 <div class="abs" style="left:72px;top:56px"><span class="pill">APROVADO PELA ARQUI</span></div>
-<div class="abs h w" style="left:72px;top:134px;font-size:62px;width:960px;white-space:nowrap">Panela de todo dia, mas bonita</div>
-<div class="abs" style="left:72px;top:226px"><span style="{BIG}">Hoje por R$ 359,90</span></div>
-<div class="abs w" style="right:40px;bottom:24px;font-size:22px;opacity:.92;text-shadow:0 1px 6px rgba(0,0,0,.4)">{CRED}</div>
-""")
-ARTS["12h-panelas-feed-2"] = page(1080, 1350, f"""
-<div class="abs h" style="left:72px;top:60px;font-size:58px;width:940px">10 peças, com tampas de vidro<br>e utensílios de bambu</div>
-<div class="abs" style="left:72px;top:225px;font-size:34px;font-weight:600">Comenta QUERO e receba o link 🤎</div>
-<div class="abs" style="left:40px;right:40px;top:300px;bottom:50px;background:url(p-branco.jpg) center/contain no-repeat"></div>
+<div class="abs h" style="left:72px;top:134px;font-size:62px;width:960px;white-space:nowrap">Panela de todo dia, mas bonita</div>
+<div class="abs" style="left:72px;top:226px"><span style="display:inline-block;background:#A55A41;color:#F3EDE4;border-radius:16px;padding:10px 30px;font-family:Fraunces,serif;font-weight:600;font-size:48px;line-height:1.1">de <s style="opacity:.8">R$ 683,88</s> por R$ 359,90</span></div>
 <div class="abs" style="right:40px;bottom:20px;font-size:22px;opacity:.8">{CRED}</div>
 """, bgc="#EFF3F7")
+ARTS["12h-panelas-feed-2"] = page(1080, 1350, f"""
+<div class="abs" style="inset:0;background:url(p-cena-full.jpg) 40% top/cover"></div>
+<div class="abs" style="left:0;right:0;top:0;height:520px;background:linear-gradient(rgba(20,35,45,.70),rgba(20,35,45,0))"></div>
+<div class="abs h w" style="left:72px;top:80px;font-size:60px;width:940px">10 peças, com tampas de vidro<br>e utensílios de bambu</div>
+<div class="abs" style="left:0;right:0;bottom:0;height:260px;background:linear-gradient(rgba(20,20,20,0),rgba(20,20,20,.55))"></div>
+<div class="abs w" style="left:72px;bottom:70px;font-size:40px;font-weight:600">Comenta QUERO e receba o link 🤎</div>
+<div class="abs w" style="right:40px;bottom:24px;font-size:22px;opacity:.9">{CRED}</div>
+""")
 
 # ---------- 21h PAPEL DE PAREDE ----------
 ARTS["21h-papel-feed-1"] = page(1080, 1350, f"""
