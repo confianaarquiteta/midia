@@ -22,9 +22,9 @@ Beijo da Arqui 🤎
 
 #jogodepanelas #panelasantiaderentes #cozinha #casadecorada #decoracao #DicaDaArqui #confianaarquiteta
 
-## 18h30 · Carrossel 2 slides · Crescimento (segunda): neutros em alta em 2026 (18h30-crescimento-1 capa com seta "Arrasta pro lado"; 18h30-crescimento-2 fundo branco com 6 cores)
+## 18h30 · Carrossel 2 slides · Crescimento (segunda): neutros em alta em 2026 (18h30-crescimento-1 capa com seta "Arrasta pro lado"; 18h30-crescimento-2 fundo branco "Queridinhas de 2026", 8 cores em grade com tampa de lata)
 Sem #publi. Capa: Jakob Owens / Unsplash. Legenda da Maira.
-Cores (Suvinil, código e RGB oficiais do site suvinil.com.br): Ouro Branco A162 (218,216,208), Algodão Egípcio F100 (234,227,213), Papel Picado B148 (216,211,202), Crômio B161 (209,208,202), Broto de Feijão B165 (208,202,193), Ovelha C164 (197,191,179).
+Cores (Suvinil, código e RGB oficiais do site suvinil.com.br): Ouro Branco A162 (218,216,208), Algodão Egípcio F100 (234,227,213), Papel Picado B148 (216,211,202), Crômio B161 (209,208,202), Broto de Feijão B165 (208,202,193), Ovelha C164 (197,191,179), Espuma Gelada A146 (217,216,207), Elefante D161 (162,162,157).
 Base da lista: pesquisa da Maira (Google, "neutros da Suvinil em alta em 2026") + ranking de cores Suvinil mais vendidas da loja Mafesa Tintas (Crômio, Papel Picado, Broto de Feijão, Algodão Egípcio; publicado em 05/2025). Não há ranking oficial de vendas de 2026 publicado pelas marcas.
 
 Confira as tintas neutras mais usadas em 2026. Qual o seu preferido? Salva pra quando for pintar 🤎
