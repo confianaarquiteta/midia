@@ -38,7 +38,7 @@ ARTS["oculos-feed-2"] = page(1080, 1350, f"""
 """)
 PROD = page(1080, 1350, f"""
 <div class="abs" style="inset:0;background:url(o-produto.jpg) center/cover"></div>
-<div class="abs h" style="left:72px;top:110px;font-size:66px;width:940px">Oval, tartaruga<br>e com proteção UV</div>
+<div class="abs h" style="left:72px;top:110px;font-size:66px;width:940px">Pronta para os<br>dias de sol?</div>
 <div class="abs" style="left:72px;bottom:70px;font-size:40px;font-weight:600">Comenta QUERO e receba o link 🤎</div>
 <div class="abs" style="right:40px;bottom:24px;font-size:22px;opacity:.8">{CRED}</div>
 """)
@@ -48,7 +48,13 @@ ARTS["oculos-feed-3"] = page(1080, 1350, """
 <div class="abs" style="left:0;right:0;top:195px"><div style="width:790px;margin:0 auto 14px;margin-left:60px;transform:rotate(-1.6deg);background:#fff;padding:10px 14px;border-radius:10px;box-shadow:0 8px 22px rgba(59,42,34,.16)"><img src="rev/r0.png" style="width:100%;display:block"></div><div style="width:790px;margin:0 auto 14px;margin-left:200px;transform:rotate(1.2deg);background:#fff;padding:10px 14px;border-radius:10px;box-shadow:0 8px 22px rgba(59,42,34,.16)"><img src="rev/r1.png" style="width:100%;display:block"></div><div style="width:790px;margin:0 auto 14px;margin-left:60px;transform:rotate(-0.8deg);background:#fff;padding:10px 14px;border-radius:10px;box-shadow:0 8px 22px rgba(59,42,34,.16)"><img src="rev/r2.png" style="width:100%;display:block"></div><div style="width:790px;margin:0 auto 14px;margin-left:200px;transform:rotate(1.5deg);background:#fff;padding:10px 14px;border-radius:10px;box-shadow:0 8px 22px rgba(59,42,34,.16)"><img src="rev/r3.png" style="width:100%;display:block"></div><div style="width:790px;margin:0 auto 14px;margin-left:60px;transform:rotate(-1.2deg);background:#fff;padding:10px 14px;border-radius:10px;box-shadow:0 8px 22px rgba(59,42,34,.16)"><img src="rev/r4.png" style="width:100%;display:block"></div><div style="width:790px;margin:0 auto 14px;margin-left:200px;transform:rotate(1.0deg);background:#fff;padding:10px 14px;border-radius:10px;box-shadow:0 8px 22px rgba(59,42,34,.16)"><img src="rev/r5.png" style="width:100%;display:block"></div><div style="width:790px;margin:0 auto 14px;margin-left:60px;transform:rotate(-1.4deg);background:#fff;padding:10px 14px;border-radius:10px;box-shadow:0 8px 22px rgba(59,42,34,.16)"><img src="rev/r6.png" style="width:100%;display:block"></div></div>
 <div class="abs" style="right:40px;bottom:16px;font-size:22px;opacity:.8">#publi · Prints das avaliações do anúncio no Mercado Livre</div>
 """)
-ARTS["oculos-feed-4"] = PROD
+ARTS["oculos-feed-4"] = page(1080, 1350, f"""
+<div class="abs h" style="left:72px;top:150px;font-size:66px;width:940px">Armação tartaruga,<br>lente marrom</div>
+<div class="abs" style="left:72px;top:330px;font-size:32px;color:#5a4a42">Formato oval, com proteção UV</div>
+<div class="abs" style="left:20px;right:20px;top:520px;height:440px;background:url(o-branco.jpg) center/contain no-repeat"></div>
+<div class="abs" style="right:40px;bottom:24px;font-size:22px;opacity:.8">{CRED}</div>
+""", bgc="#fff")
+ARTS["oculos-feed-5"] = PROD
 
 async def main():
     async with async_playwright() as p:
