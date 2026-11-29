@@ -22,10 +22,10 @@ def page(w, h, body, bgc="#F3EDE4"):
 ARTS = {}
 CRED = "#publi · Foto: anúncio da loja"
 ARTS["robo-feed-1"] = page(1080, 1350, f"""
-<div class="abs" style="left:0;top:330px;width:1080px;height:1000px;background:url(r-estacao.jpg) center bottom/auto 1000px no-repeat"></div>
+<div class="abs" style="left:0;top:360px;width:1080px;height:960px;background:url(r-estacao.jpg) center bottom/auto 960px no-repeat"></div>
 <div class="abs" style="left:72px;top:56px"><span class="pill">APROVADO PELA ARQUI</span></div>
-<div class="abs h" style="left:72px;top:134px;font-size:76px;width:960px">O robô aspirador<br>veio pra ficar</div>
-<div class="abs" style="left:72px;bottom:110px"><span class="tag" style="background:#A55A41;color:#F3EDE4">53% off hoje</span></div>
+<div class="abs h" style="left:72px;top:134px;font-size:58px;width:960px;white-space:nowrap">O robô aspirador veio pra ficar</div>
+<div class="abs" style="left:72px;top:220px"><span style="display:inline-block;background:#A55A41;color:#F3EDE4;border-radius:16px;padding:10px 30px;font-family:Fraunces,serif;font-weight:600;font-size:64px;line-height:1.1">53% off hoje</span></div>
 <div class="abs" style="right:40px;bottom:24px;font-size:22px;opacity:.8">{CRED}</div>
 """, bgc="#fff")
 ARTS["robo-feed-2"] = page(1080, 1350, f"""
