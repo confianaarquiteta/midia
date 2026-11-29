@@ -46,7 +46,7 @@ ARTS["21h-papel-feed-1"] = page(1080, 1350, f"""
 <div class="abs" style="left:0;right:0;top:0;height:520px;background:linear-gradient(rgba(40,24,14,.55),rgba(40,24,14,0))"></div>
 <div class="abs" style="left:72px;top:56px"><span class="pill">APROVADO PELA ARQUI</span></div>
 <div class="abs h w" style="left:72px;top:134px;font-size:62px;width:960px">Parece painel de madeira…<br>mas é papel de parede</div>
-<div class="abs" style="left:72px;top:300px"><span style="{BIG}">38% off hoje</span></div>
+<div class="abs" style="left:72px;top:300px"><span style="display:inline-block;background:#A55A41;color:#F3EDE4;border-radius:16px;padding:10px 30px;font-family:Fraunces,serif;font-weight:600;font-size:46px;line-height:1.1">de <s style="opacity:.8">R$ 54,90</s> por R$ 34,03 o rolo</span></div>
 <div class="abs w" style="right:40px;bottom:24px;font-size:22px;opacity:.92;text-shadow:0 1px 6px rgba(0,0,0,.4)">{CRED}</div>
 """)
 ARTS["21h-papel-feed-2"] = page(1080, 1350, f"""
