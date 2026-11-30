@@ -24,7 +24,7 @@ Beijo da Arqui 🤎
 
 ## 18h30 · Carrossel 7 slides · Crescimento (segunda): "As cores de tinta neutras mais usadas em 2026" (18h30-crescimento-1 a 7)
 Sem #publi. Slide 1: fundo branco com as 6 cores + "Veja aplicadas →". Slides 2 a 7: cada cor aplicada num ambiente (simulações oficiais do site da Suvinil, crédito "Simulação: Suvinil"), com o nome e o código escritos na própria parede.
-Cores (Suvinil, código e RGB oficiais do site suvinil.com.br): Ouro Branco A162 (quarto, imagem enviada pela Maira, crédito "Imagem ilustrativa"), Algodão Egípcio F100 (sala), Papel Picado B148 (jantar), Crômio B161 (sala), Broto de Feijão B165 (cozinha/jantar), Ovelha C164 (fachada/varanda).
+Cores (Suvinil, código e RGB oficiais do site suvinil.com.br): Ouro Branco A162 (quarto, imagem enviada pela Maira, crédito "Imagem ilustrativa"), Algodão Egípcio F100 (sala), Papel Picado B148 (jantar), Crômio B161 (sala), Broto de Feijão B165 (cozinha/jantar), Ovelha C164 (sala).
 Base da lista: pesquisa da Maira (Google) + ranking Suvinil mais vendidas da loja Mafesa Tintas (05/2025). Não há ranking oficial de vendas de 2026 publicado pelas marcas.
 
 Confira as tintas neutras mais usadas em 2026. Qual o seu preferido? Salva pra quando for pintar 🤎

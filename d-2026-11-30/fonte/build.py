@@ -72,14 +72,15 @@ ARTS["18h30-crescimento-1"] = page(1080, 1350, f"""
 <div class="abs" style="right:60px;bottom:40px;display:flex;align-items:center;gap:16px;background:#A55A41;color:#F3EDE4;border-radius:60px;padding:16px 34px;font-weight:600;font-size:32px">Veja aplicadas <span style="font-size:44px;line-height:1">→</span></div>
 <div class="abs" style="left:72px;bottom:52px;font-size:20px;color:#6b5a52;width:520px">Cores pelo RGB oficial da Suvinil.<br>Na tela o tom pode variar.</div>
 """, bgc="#fff")
-POS={"s-ouro":(390,120,68),"s-algodao":(370,210,80),"s-papel":(150,70,72),"s-cromio":(110,230,92),"s-broto":(430,195,62),"s-ovelha":(330,440,70)}
+POS={"s-ouro":(390,120,68),"s-algodao":(370,210,80),"s-papel":(150,70,72),"s-cromio":(110,230,92),"s-broto":(560,140,62),"s-ovelha":(165,185,80)}
 for i,(n,c,r,f) in enumerate(CORES, start=2):
     x,y,fs=POS[f]
     ARTS[f"18h30-crescimento-{i}"] = page(1080, 1350, f"""
 <div class="abs" style="inset:0;background:url({f}.jpg) center/cover"></div>
-<div class="abs" style="left:{x}px;top:{y}px;color:#3B2A22">
-<div style="font-family:Fraunces,serif;font-weight:600;font-size:{fs}px;line-height:1;letter-spacing:-.5px;opacity:.88;text-shadow:0 1px 18px rgba(255,255,255,.55)">{n}</div>
-<div style="display:flex;align-items:center;gap:12px;margin-top:14px;font-size:{int(fs*.36)}px;letter-spacing:3px;opacity:.75"><span style="display:inline-block;width:{int(fs*.4)}px;height:{int(fs*.4)}px;border-radius:50%;background:rgb({r});box-shadow:0 0 0 2px rgba(59,42,34,.35)"></span>SUVINIL · {c}</div></div>
+<div class="abs" style="left:{x}px;top:{y}px;color:#3B2A22{";display:flex;align-items:center;gap:24px" if f=="s-broto" else ""}">
+<div style="width:170px;height:170px;border-radius:18px;background:rgb({r});box-shadow:0 0 0 4px #fff,0 10px 30px rgba(0,0,0,.18)"></div>
+<div><div style="font-family:Fraunces,serif;font-weight:600;font-size:{int(fs*.6)}px;line-height:1;letter-spacing:-.3px;opacity:.88;margin-top:{0 if f=="s-broto" else 22}px;text-shadow:0 1px 18px rgba(255,255,255,.55)">{n}</div>
+<div style="margin-top:8px;font-size:{int(fs*.3)}px;letter-spacing:3px;opacity:.75">SUVINIL · {c}</div></div></div>
 <div class="abs" style="right:36px;bottom:20px;font-size:20px;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.5)">{"Imagem ilustrativa" if f=="s-ouro" else "Simulação: Suvinil"}</div>
 """)
 
