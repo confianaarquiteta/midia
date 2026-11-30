@@ -53,7 +53,7 @@ ARTS["pintura-2"] = page("""
 
 # 3 passos 1-3 (foto do leque) -> definido depois de fotostep
 ITEMS3 = [
- ("1", "Escolha a parede", "Para pintar sozinha, não sugiro uma parede muito grande. Em geral, de 1 L a 3,6 L de tinta já resolve."),
+ ("1", "Escolha a parede", "Para pintar sozinha, não sugiro uma parede muito grande. Em geral, 1 a 3,6 L de tinta bastam."),
  ("2", "Defina a cor e o acabamento", "Parede com muitas imperfeições? Fosca. Quer praticidade na limpeza? Acetinada (só que ela pede mais demãos, ok?)."),
  ("3", "Compre a tinta e os materiais", "Pincel, rolo, lona para proteger e fita crepe azul, que é a mais indicada."),
 ]
