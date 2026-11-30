@@ -62,31 +62,35 @@ ARTS["pintura-3"] = page(f"""
 <div class="abs foot">@confianaarquiteta</div>
 """)
 
-# 4 passos 4-6
-ARTS["pintura-4"] = page(f"""
-<div class="abs" style="left:72px;top:90px"><span class="pill">PREPARANDO</span></div>
-<div class="abs" style="left:72px;top:250px;width:930px">{steps([
- ("4", "Tire os objetos", "E proteja o local com a lona."),
- ("5", "Demarque com a fita", "Fica mais fácil e evita erros, principalmente na meia parede e no desenho."),
- ("6", "Leia a embalagem", "Siga as instruções do fabricante para preparar a tinta."),
-])}</div>
-<div class="abs foot">@confianaarquiteta</div>
+def fotostep(img, h, pos, pill, items, pillbg="#6F7C5E"):
+    return page(f"""
+<div class="abs" style="left:0;top:0;width:1080px;height:{h}px;background:url({img}) {pos}/cover"></div>
+<div class="abs" style="left:0;top:{h-260}px;width:1080px;height:262px;background:linear-gradient(rgba(243,237,228,0),#F3EDE4)"></div>
+<div class="abs" style="left:72px;top:{h-40}px"><span class="pill" style="background:{pillbg}">{pill}</span></div>
+<div class="abs ms" style="left:72px;top:{h+70}px;width:930px">{steps(items)}</div>
+<div class="abs" style="right:36px;bottom:22px;font-size:20px;color:#6b5a52">Imagem ilustrativa</div>
 """)
 
-# 5 passos 7-9 (foto do rolo, texto na parte branca)
-ARTS["pintura-5"] = page(f"""
-<div class="abs" style="inset:0;background:url(rolo.jpg) center/cover"></div>
-<div class="abs" style="left:72px;top:780px"><span class="pill" style="background:#A55A41">MÃOS NA MASSA</span></div>
-<div class="abs ms" style="left:72px;top:885px;width:930px">{steps([
+# 4 passos 4-6 (foto da fita)
+ARTS["pintura-4"] = fotostep("f-fita.png", 760, "center 30%", "PREPARANDO", [
+ ("4", "Tire os objetos", "E proteja o local com a lona."),
+ ("5", "Demarque com a fita", "Fica mais fácil e evita erros."),
+ ("6", "Leia a embalagem", "E prepare a tinta como o fabricante indica."),
+])
+
+# 5 passos 7-8 (foto do casal pintando)
+ARTS["pintura-5"] = fotostep("f-casal.png", 960, "center 40%", "MÃOS NA MASSA", [
  ("7", "Pinte!", ""),
  ("8", "Respeite o tempo entre as demãos", ""),
- ("9", "Espere secar para tirar as fitas", "E organize tudo."),
-])}</div>
-<div class="abs" style="right:36px;bottom:22px;font-size:20px;color:#6b5a52">Foto: Theme Photos / Unsplash</div>
-""", bgc="#fff")
+], pillbg="#A55A41")
 
-# 6 dica final
-ARTS["pintura-6"] = page("""
+# 6 passo 9 (foto tirando a fita)
+ARTS["pintura-6"] = fotostep("f-tirar.png", 1000, "62% center", "FINALIZANDO", [
+ ("9", "Espere secar para tirar as fitas", "E organize tudo."),
+])
+
+# 7 dica final
+ARTS["pintura-7"] = page("""
 <div class="abs" style="left:72px;top:110px"><span class="pill" style="background:#F3EDE4;color:#A55A41">DICA BEM ÚTIL</span></div>
 <div class="abs h" style="left:72px;top:250px;font-size:80px;width:930px;color:#F3EDE4">Tinta boa dá menos trabalho</div>
 <div class="abs" style="left:72px;top:520px;font-size:44px;line-height:1.38;width:910px;color:#F3EDE4">Usando Suvinil, você terá menos trabalho, porque ela cobre muito bem. Se não for possível, priorize sempre as primeiras linhas de tinta.</div>
