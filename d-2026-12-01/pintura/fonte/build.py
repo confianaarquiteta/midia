@@ -79,8 +79,8 @@ ARTS["pintura-4"] = fotostep("f-fita.png", 760, "center 30%", "PREPARANDO", [
 ])
 
 # 5 passos 7-8 (foto do casal pintando)
-ARTS["pintura-5"] = fotostep("f-casal.png", 960, "center 40%", "MÃOS NA MASSA", [
- ("7", "Pinte!", ""),
+ARTS["pintura-5"] = fotostep("f-casal.png", 860, "center 40%", "HORA DE PINTAR", [
+ ("7", "Mãos na massa", "Coloque uma música e aproveite esse momento 🎶"),
  ("8", "Respeite o tempo entre as demãos", ""),
 ], pillbg="#A55A41")
 
