@@ -79,12 +79,11 @@ ARTS["pintura-4"] = fotostep("f-fita.png", 820, "center 30%", "PREPARANDO", [
 # 5 passos 7-8 (foto do casal pintando)
 ARTS["pintura-5"] = fotostep("f-casal.png", 980, "center 40%", "HORA DE PINTAR", [
  ("7", "Mãos na massa", "Coloque uma música e aproveite esse momento 🎶"),
- ("8", "Respeite o tempo entre as demãos", ""),
-], pillbg="#A55A41")
+], pillbg="#A55A41").replace('<div class="abs" style="right:36px','<div class="abs" style="left:146px;top:1160px;font-size:26px;color:#6b5a52;font-style:italic">Obs.: respeite o tempo de secagem entre as demãos.</div><div class="abs" style="right:36px')
 
 # 6 passo 9 (foto tirando a fita)
 ARTS["pintura-6"] = fotostep("f-tirar.png", 1080, "62% center", "FINALIZANDO", [
- ("9", "Espere secar para tirar as fitas", "E organize tudo."),
+ ("8", "Espere secar para tirar as fitas", "E organize tudo."),
 ])
 
 # 7 dica final
