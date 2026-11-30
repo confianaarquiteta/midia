@@ -42,15 +42,13 @@ def wall(inner):
 W1 = wall('<div style="position:absolute;inset:0;background:#A55A41"></div>')
 W2 = wall('<div style="position:absolute;left:0;right:0;bottom:0;height:52%;background:#6F7C5E"></div>')
 W3 = wall('<div style="position:absolute;left:70px;width:140px;bottom:26px;height:250px;background:#C98A5E;border-radius:70px 70px 0 0"></div>')
-ARTS["pintura-2"] = page(f"""
-<div class="abs h" style="left:72px;top:110px;font-size:76px;width:940px">Uma parede, meia parede ou um desenho</div>
-<div class="abs" style="left:72px;top:330px;font-size:38px;line-height:1.35;width:920px;color:#4a3a32">Uma das grandes apostas de tintas para 2027 são os pontos de cor expressivos.</div>
-<div class="abs" style="left:72px;top:560px;display:flex;gap:40px">
- <div>{W1}<div style="font-size:34px;font-weight:700;margin-top:24px;text-align:center">Parede inteira</div></div>
- <div>{W2}<div style="font-size:34px;font-weight:700;margin-top:24px;text-align:center">Meia parede</div></div>
- <div>{W3}<div style="font-size:34px;font-weight:700;margin-top:24px;text-align:center">Desenho</div></div>
-</div>
-<div class="abs foot">@confianaarquiteta</div>
+ARTS["pintura-2"] = page("""
+<div class="abs h" style="left:72px;top:80px;font-size:70px;width:940px">Uma parede, meia parede ou um desenho</div>
+<div class="abs" style="left:72px;top:262px;font-size:34px;line-height:1.35;width:930px;color:#4a3a32">Uma das grandes apostas de tintas para 2027 são os pontos de cor expressivos.</div>
+<div class="abs" style="left:40px;top:400px;width:490px;height:880px;border-radius:14px;overflow:hidden;background:url(r-azul.png) 60% center/cover"><span style="position:absolute;left:20px;bottom:20px;background:#F3EDE4;color:#3B2A22;border-radius:30px;padding:10px 22px;font-weight:700;font-size:28px">Parede inteira</span></div>
+<div class="abs" style="left:550px;top:400px;width:490px;height:430px;border-radius:14px;overflow:hidden;background:url(r-meia.png) center 70%/cover"><span style="position:absolute;left:20px;bottom:20px;background:#F3EDE4;color:#3B2A22;border-radius:30px;padding:10px 22px;font-weight:700;font-size:28px">Meia parede</span></div>
+<div class="abs" style="left:550px;top:850px;width:490px;height:430px;border-radius:14px;overflow:hidden;background:url(r-bloco.png) 55% 35%/cover"><span style="position:absolute;left:20px;bottom:20px;background:#F3EDE4;color:#3B2A22;border-radius:30px;padding:10px 22px;font-weight:700;font-size:28px">Desenho</span></div>
+<div class="abs" style="right:40px;bottom:30px;font-size:20px;color:#6b5a52">Imagens ilustrativas</div>
 """)
 
 # 3 passos 1-3
