@@ -1,0 +1,17 @@
+# Dica: toque de cor com pintura (pauta da Maira, 29/11) · data a definir · aguarda ok
+Carrossel 6 slides (pintura-1 a 6) · sem #publi, sem link · Maira vai tentar um vídeo no Google Flow (se usar, rotular como feito com IA)
+Fotos: capa Spacejoy / Unsplash (render, "Imagem ilustrativa"); slide 5 Theme Photos / Unsplash. Slide 2 é ilustração.
+
+Dica de hoje: como dar um toque de cor na sua sala ou quarto de forma fácil 🤎
+
+Uma das grandes apostas de tintas para 2027 são os pontos de cor expressivos e, hoje, vou te inspirar a fazer isso: pintar uma parede, meia parede ou até criar um desenho.
+
+Arrasta pro lado que eu te mostro o passo a passo.
+
+Dica bem útil: usando Suvinil, você terá menos trabalho, pois ela cobre muito bem! Se não for possível, priorize sempre as primeiras linhas de tinta.
+
+Salva pra quando for pintar 🤎
+
+Beijo da Arqui 🤎
+
+#pintura #paredecolorida #meiaparede #decoracao #casadecorada #DicaDaArqui #confianaarquiteta
