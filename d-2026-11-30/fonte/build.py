@@ -78,7 +78,7 @@ for i,(n,c,r,f) in enumerate(CORES, start=2):
 <div class="abs" style="left:48px;bottom:56px;display:flex;align-items:center;gap:24px;background:rgba(255,255,255,.92);border-radius:20px;padding:22px 34px 22px 22px;box-shadow:0 6px 20px rgba(0,0,0,.12)">
 <div style="width:96px;height:96px;border-radius:14px;background:rgb({r});box-shadow:inset 0 0 0 2px rgba(59,42,34,.12)"></div>
 <div><div class="h" style="font-size:46px">{n}</div><div style="font-size:24px;color:#6b5a52;margin-top:4px">Suvinil · {c}</div></div></div>
-<div class="abs" style="right:36px;bottom:20px;font-size:20px;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.5)">Simulação: Suvinil</div>
+<div class="abs" style="right:36px;bottom:20px;font-size:20px;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.5)">{"Imagem ilustrativa" if f=="s-ouro" else "Simulação: Suvinil"}</div>
 """)
 
 async def main():
