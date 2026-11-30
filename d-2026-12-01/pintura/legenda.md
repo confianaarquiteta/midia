@@ -1,6 +1,6 @@
 # Dica: toque de cor com pintura (pauta da Maira, 29/11) · data a definir · aguarda ok
 Carrossel 6 slides (pintura-1 a 6) · sem #publi, sem link · Maira vai tentar um vídeo no Google Flow (se usar, rotular como feito com IA)
-Fotos: capa Spacejoy / Unsplash (render, "Imagem ilustrativa"); slide 5 Theme Photos / Unsplash. Slide 2 é ilustração.
+Fotos: capa enviada pela Maira (texto "Passo a passo para dar um toque de cor na sua parede de forma fácil"); slide 5 Theme Photos / Unsplash. Slide 2 é ilustração.
 
 Dica de hoje: como dar um toque de cor na sua sala ou quarto de forma fácil 🤎
 

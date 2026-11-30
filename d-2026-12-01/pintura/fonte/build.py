@@ -29,12 +29,11 @@ ARTS = {}
 
 # 1 capa
 ARTS["pintura-1"] = page("""
-<div class="abs" style="inset:0;background:url(capa.jpg) center/cover"></div>
-<div class="abs" style="left:0;right:0;top:0;height:640px;background:linear-gradient(rgba(30,40,28,.72),rgba(30,40,28,0))"></div>
-<div class="abs" style="left:72px;top:70px"><span class="pill" style="background:#F3EDE4;color:#3B2A22">DICA DA ARQUI</span></div>
-<div class="abs h" style="left:72px;top:160px;font-size:88px;width:940px;color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.25)">Um toque de cor<br>na sala ou no quarto</div>
-<div class="abs" style="left:72px;top:380px;font-size:40px;color:#fff;font-weight:600;text-shadow:0 2px 16px rgba(0,0,0,.3)">do jeito fácil · passo a passo →</div>
-<div class="abs" style="right:36px;bottom:22px;font-size:20px;color:#fff;opacity:.9">Imagem ilustrativa · Spacejoy / Unsplash</div>
+<div class="abs" style="inset:0;background:url(capa-maira.jpg) center/cover"></div>
+<div class="abs" style="left:715px;top:290px;width:345px;color:#3B2A22">
+<span class="pill" style="font-size:22px;padding:12px 24px;letter-spacing:4px">DICA DA ARQUI</span>
+<div class="h" style="font-size:54px;margin-top:24px;line-height:1.1">Passo a passo para dar um toque de cor na sua parede de forma fácil</div>
+<div style="font-size:30px;font-weight:600;margin-top:24px">arrasta →</div></div>
 """)
 
 # 2 onde pintar (ilustração simples)
