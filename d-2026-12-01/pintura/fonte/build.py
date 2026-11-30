@@ -14,7 +14,7 @@ body{width:1080px;height:1350px;overflow:hidden;font-family:Inter,sans-serif;bac
 .n{font-family:Fraunces,serif;font-weight:600;color:#A55A41;font-size:96px;line-height:.9;width:76px;flex:none}
 .t{font-size:52px;font-weight:700;line-height:1.15}
 .d{font-size:40px;line-height:1.35;color:#4a3a32;margin-top:8px}
-.ms .st{margin-bottom:34px}.ms .t{font-size:46px}.ms .n{font-size:84px}
+.p3 .d{font-size:35px}.p3 .t{font-size:44px}.ms .st{margin-bottom:34px}.ms .t{font-size:46px}.ms .n{font-size:84px}
 .foot{right:72px;bottom:56px;font-size:26px;color:#6b5a52}
 </style></head><body>%(body)s</body></html>"""
 
@@ -51,16 +51,12 @@ ARTS["pintura-2"] = page("""
 <div class="abs" style="right:40px;bottom:30px;font-size:20px;color:#6b5a52">Imagens ilustrativas</div>
 """)
 
-# 3 passos 1-3
-ARTS["pintura-3"] = page(f"""
-<div class="abs" style="left:72px;top:90px"><span class="pill">ANTES DE COMPRAR</span></div>
-<div class="abs" style="left:72px;top:250px;width:930px">{steps([
- ("1", "Escolha a parede", "Para pintar sozinha, não sugiro uma parede muito grande. Em geral, de 1 L a 3,6 L de tinta resolvem."),
+# 3 passos 1-3 (foto do leque) -> definido depois de fotostep
+ITEMS3 = [
+ ("1", "Escolha a parede", "Para pintar sozinha, não sugiro uma parede muito grande. Em geral, de 1 L a 3,6 L de tinta já resolve."),
  ("2", "Defina a cor e o acabamento", "Parede com muitas imperfeições? Fosca. Quer praticidade na limpeza? Acetinada (só que ela pede mais demãos, ok?)."),
  ("3", "Compre a tinta e os materiais", "Pincel, rolo, lona para proteger e fita crepe azul, que é a mais indicada."),
-])}</div>
-<div class="abs foot">@confianaarquiteta</div>
-""")
+]
 
 def fotostep(img, h, pos, pill, items, pillbg="#6F7C5E"):
     return page(f"""
@@ -70,6 +66,8 @@ def fotostep(img, h, pos, pill, items, pillbg="#6F7C5E"):
 <div class="abs ms" style="left:72px;top:{h+70}px;width:930px">{steps(items)}</div>
 <div class="abs" style="right:36px;bottom:22px;font-size:20px;color:#6b5a52">Imagem ilustrativa</div>
 """)
+
+ARTS["pintura-3"] = fotostep("f-leque.png", 540, "center 45%", "ANTES DE COMPRAR", ITEMS3).replace('class="abs ms"','class="abs ms p3"')
 
 # 4 passos 4-6 (foto da fita)
 ARTS["pintura-4"] = fotostep("f-fita.png", 760, "center 30%", "PREPARANDO", [
