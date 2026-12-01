@@ -13,19 +13,19 @@ body{width:1080px;height:1350px;overflow:hidden;font-family:P;position:relative;
 </style></head><body>%(body)s</body></html>"""
 def page(body, bg="#fff"): return BASE % dict(F=F, body=body, bg=bg)
 ARTS = {}
-# Capa: fundo todo branco (mesmo fundo da foto), texto no proprio fundo
+# Capa: imagem da Maira (varanda, IA), sangrada; texto no chao com degrade
 ARTS["12h-varal-feed-1"] = page("""
-<div class="abs" style="left:0;right:0;bottom:0;height:1090px;background:url(v-branco.jpg) center bottom/contain no-repeat"></div>
-<div class="abs" style="left:0;right:0;top:70px;text-align:center;font-size:58px;line-height:1.15">
-<b>3 andares de varal</b><br><span style="font-weight:400">num cantinho de 73 cm…</span></div>
-<div class="abs" style="left:0;right:0;top:232px;text-align:center">
-<div style="font-weight:700;font-size:40px;letter-spacing:.04em;color:#A55A41">HOJE POR R$ 78,90</div></div>
+<div class="abs" style="inset:0;background:url(v-varanda.png) center/cover"></div>
+<div class="abs" style="left:0;right:0;top:0;height:360px;background:linear-gradient(rgba(45,28,18,.66),rgba(45,28,18,.38) 60%,rgba(45,28,18,0))"></div>
+<div class="abs w" style="left:0;right:0;top:64px;text-align:center;font-size:54px;line-height:1.15"><b>3 andares de varal</b> <span style="font-weight:400">num cantinho…</span></div>
+<div class="abs w" style="left:0;right:0;top:146px;text-align:center;font-weight:700;font-size:38px;letter-spacing:.05em">HOJE POR R$ 78,90</div>
+<div class="abs w" style="right:30px;bottom:22px;font-size:20px;font-weight:300;opacity:.95;text-shadow:0 1px 6px rgba(0,0,0,.6)">Imagem ilustrativa criada com IA</div>
 """)
-# Slide 2: foto de ambiente sangrada, CTA curto no chao livre
+# Slide 2: fundo todo branco (mesmo da foto), CTA no proprio fundo
 ARTS["12h-varal-feed-2"] = page("""
-<div class="abs" style="inset:0;background:url(v-ambiente.jpg) center/cover"></div>
-<div class="abs" style="left:0;right:0;bottom:0;height:300px;background:linear-gradient(rgba(40,25,15,0),rgba(40,25,15,.45))"></div>
-<div class="abs w" style="left:0;right:0;bottom:70px;text-align:center;font-size:44px"><b>Comenta QUERO</b> <span style="font-weight:300">para receber o link 🤎</span></div>
+<div class="abs" style="left:0;right:0;top:40px;height:1110px;background:url(v-branco.jpg) center top/contain no-repeat"></div>
+<div class="abs" style="left:0;right:0;bottom:80px;text-align:center;font-size:44px"><b>Comenta QUERO</b> <span style="font-weight:300">para receber o link 🤎</span></div>
+<div class="abs" style="right:30px;bottom:22px;font-size:20px;font-weight:300;color:#6b5a52">Foto: anúncio da loja</div>
 """)
 async def main():
     async with async_playwright() as p:
