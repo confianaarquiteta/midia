@@ -6,7 +6,7 @@ Link (da Maira): https://meli.la/2LGRrda · em 30/11 (noite): R$ 78,90, preço "
 Capa: imagem da varanda enviada pela Maira (IA, produto fiel ao anúncio), "Hoje por R$ 78,90", crédito "Imagem ilustrativa criada com IA". Slide 2: medidas (foto do anúncio) + outros 2 tamanhos embaixo. Capa: Maira vai refazer a imagem em 01/12 (altura do varal desproporcional). Slide 3: suporte para cabides (foto do anúncio, recortada sem o quadro de propaganda). Slide 4: dicas de montagem de 2 compradores (avaliações), na mesma imagem. Slide 5: "Quem comprou, aprovou" com 4 recortes de avaliações (sem nome/foto) + CTA. Pedido da Maira, 30/11.
 Tamanhos no anúncio: 76x64x1,7 m, 76x70x1,7 m e 76x73x1,6 m (R$ 78,90 é o de 76x73x1,6). Ficha: 73 cm de largura, 1,60 m de altura, aço e plástico, até 10 kg. Descrição: 4 rodinhas, suporte para cabides, barra para sapatos, dobrável.
 
-Legenda FINAL escrita pela Maira (30/11, versão 2), com a correção pedida por ela em 01/12 ("+10 mil vendidos e +100 mil opiniões"). APROVADO pela Maira em 01/12 para 02/12 às 12h.
+Legenda FINAL escrita pela Maira (30/11, versão 2), com a correção pedida por ela em 01/12 ("+10 mil vendidos e +100 mil opiniões"). APROVADO pela Maira em 01/12 para 02/12 às 12h; agendamento PAUSADO: Maira refazendo a capa no ChatGPT.
 
 #publi Olha esse varal de piso! Tem 3 andares e mede 1,60 a 1,70m de altura, cabe muita coisaaa 🤎 chega de sofrer com roupa acumulada
 
@@ -24,7 +24,7 @@ Capa: imagem ilustrativa criada com IA.
 #varaldechao #areadeservico #organizacao #casaorganizada #apartamentopequeno #DicaDaArqui #confianaarquiteta
 
 ## 18h30 · Carrossel 7 slides · Crescimento: passo a passo da pintura (pasta pintura/, legenda em pintura/legenda.md)
-Maira, 30/11: sem meme amanhã; posta o carrossel da pintura. O Reels de pintar fica para outro dia.
+PUBLICADO em 01/12 ~20h40 com ok da Maira (media 18124942199283614). Maira, 30/11: sem meme amanhã; posta o carrossel da pintura. O Reels de pintar fica para outro dia.
 
 Story do 18h30: 18h30-story.jpg (capa da pintura, sem #publi).
 
