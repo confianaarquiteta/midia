@@ -26,4 +26,29 @@ Capa: imagem ilustrativa criada com IA.
 ## 18h30 · Carrossel 7 slides · Crescimento: passo a passo da pintura (pasta pintura/, legenda em pintura/legenda.md)
 Maira, 30/11: sem meme amanhã; posta o carrossel da pintura. O Reels de pintar fica para outro dia.
 
-## 21h · trocar as câmeras Intelbras por outro item (Maira, 30/11) · a definir
+Story do 18h30: 18h30-story.jpg (capa da pintura, sem #publi).
+
+## 21h · Carrossel 4 fotos · Jogo de jantar 10 peças Ryo Maresia, Oxford (21h-jantar-feed-1 a 4) · no lugar das câmeras Intelbras (Maira, 30/11)
+Link: https://meli.la/2614F13 · em 01/12 (13h30): de R$ 323,89 por R$ 199,90 (38% off; "de" coerente com o jogo de 20 peças, de R$ 599,90) · 4,9 (22.728 opiniões), +1000 vendidos, 1º em Aparelhos de Jantar Oxford · comissão 12% na página (o hub mostrou 16% com ganhos extras) · loja oficial Oxford
+Atenção: o jogo de 20 peças da mesma linha entrou no carrossel de Black Friday de 27/11.
+Capa: mesa posta (foto do anúncio) + "Repara na borda feita à mão…" + "DE R$ 323,89 POR R$ 199,90". Slides: xícara 220 ml; prato raso 27,5 cm; o que vem (fundo branco) + "Comenta QUERO".
+Story: 21h-story-link.jpg (de/por + "preço de hoje, pode mudar", #publi, espaço livre no meio para a figurinha de link).
+
+#publi Sua mesa de fim de ano pode ficar assim: simples, aconchegante e com aquele detalhe que faz toda a diferença… 🤎
+
+Esse é o jogo de jantar Ryo Maresia, da Oxford. O filete da borda é aplicado à mão, então cada peça é única (a linha se inspira no wabi-sabi, conceito japonês que valoriza o imperfeito).
+
+São 10 peças em porcelana:
+-2 pratos rasos de 27,5 cm
+-2 pratos fundos de 22,5 cm
+-2 pratos de sobremesa de 21,5 cm
+-2 xícaras de 220 ml com pires
+-vai na lava-louças e no micro-ondas
+
+Nota 4,9 com mais de 22 mil opiniões. Hoje sai de R$ 323,89 por R$ 199,90 (o preço pode mudar).
+
+Comenta QUERO que eu te mando o link
+
+Beijo da Arqui 🤎
+
+#mesaposta #jogodejantar #mesadenatal #decoracao #casadecorada #DicaDaArqui #confianaarquiteta
