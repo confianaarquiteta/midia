@@ -21,12 +21,33 @@ ARTS["12h-varal-feed-1"] = page("""
 <div class="abs w" style="left:0;right:0;top:146px;text-align:center;font-weight:700;font-size:38px;letter-spacing:.05em">HOJE POR R$ 78,90</div>
 <div class="abs w" style="right:30px;bottom:22px;font-size:20px;font-weight:300;opacity:.95;text-shadow:0 1px 6px rgba(0,0,0,.6)">Imagem ilustrativa criada com IA</div>
 """)
-# Slide 2: fundo todo branco (mesmo da foto), CTA no proprio fundo
+# Slide 2: medidas (foto do anuncio, fundo branco igual ao da foto)
 ARTS["12h-varal-feed-2"] = page("""
-<div class="abs" style="left:0;right:0;top:40px;height:1110px;background:url(v-branco.jpg) center top/contain no-repeat"></div>
-<div class="abs" style="left:0;right:0;bottom:80px;text-align:center;font-size:44px"><b>Comenta QUERO</b> <span style="font-weight:300">para receber o link 🤎</span></div>
-<div class="abs" style="right:30px;bottom:22px;font-size:20px;font-weight:300;color:#6b5a52">Foto: anúncio da loja</div>
+<div class="abs" style="left:0;right:0;top:30px;bottom:30px;background:url(v-medidas.png) center/contain no-repeat"></div>
+<div class="abs" style="right:30px;bottom:18px;font-size:20px;font-weight:300;color:#6b5a52">Foto: anúncio da loja</div>
 """)
+# Slide 3: suporte para cabides (recorte sem o quadro de propaganda)
+ARTS["12h-varal-feed-3"] = page("""
+<div class="abs" style="inset:0;background:url(v-cabides-crop.png) center/cover"></div>
+<div class="abs" style="left:72px;top:90px;font-size:56px;line-height:1.1"><b>Suporte</b><br><span style="font-weight:300">para cabides</span></div>
+<div class="abs" style="right:30px;bottom:18px;font-size:20px;font-weight:300;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.5)">Foto: anúncio da loja</div>
+""")
+# Slide 4: dica de montagem de um comprador
+PASSOS=["Monte primeiro as “bandejas”.","Monte a base.","Monte as laterais e os centros.","Monte o topo separado. As duas varetas do topo parecem menores, mas é por causa dos parafusos, que deixam elas frouxas.","Encaixe as bandejas.","Está pronto :)"]
+lst="".join(f'<div style="display:flex;gap:28px;margin-bottom:34px"><div style="font-weight:700;color:#A55A41;font-size:44px;line-height:1;width:40px">{i}</div><div style="font-size:36px;line-height:1.3">{t}</div></div>' for i,t in enumerate(PASSOS,1))
+ARTS["12h-varal-feed-4"] = page(f"""
+<div class="abs" style="left:90px;right:90px;top:120px;font-size:60px;line-height:1.1"><b>Dica de montagem</b><br><span style="font-weight:300;font-size:40px;letter-spacing:.06em">de quem já comprou</span></div>
+<div class="abs" style="left:90px;right:100px;top:380px">{lst}</div>
+<div class="abs" style="left:90px;bottom:40px;font-size:22px;font-weight:300;color:#6b5a52">Dica de um comprador, nas avaliações do anúncio no Mercado Livre</div>
+""", bg="#F3EDE4")
+# Slide 5: avaliacoes reais (recortes sem nome nem foto)
+def rc(f,top,left,rot,w=740): return f'<img class="abs" src="{f}" style="left:{left}px;top:{top}px;width:{w}px;transform:rotate({rot}deg);box-shadow:0 10px 28px rgba(59,42,34,.16);border-radius:10px;padding:18px;background:#fff">'
+ARTS["12h-varal-feed-5"] = page(f"""
+<div class="abs" style="left:0;right:0;top:80px;text-align:center;font-size:58px"><b>Quem comprou,</b> <span style="font-weight:300">aprovou</span></div>
+{rc("r1.png",200,140,-1.5)}{rc("r3.png",640,200,1.2)}{rc("r2.png",840,110,-1)}{rc("r4.png",1010,210,1.5)}
+<div class="abs" style="left:0;right:0;bottom:80px;text-align:center;font-size:42px"><b>Comenta QUERO</b> <span style="font-weight:300">para receber o link 🤎</span></div>
+<div class="abs" style="left:0;right:0;bottom:30px;text-align:center;font-size:20px;font-weight:300;color:#6b5a52">Prints das avaliações do anúncio no Mercado Livre</div>
+""", bg="#F3EDE4")
 async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch()
