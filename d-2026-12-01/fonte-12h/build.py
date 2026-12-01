@@ -34,13 +34,15 @@ ARTS["12h-varal-feed-3"] = page("""
 <div class="abs" style="left:72px;top:90px;font-size:56px;line-height:1.1"><b>Suporte</b><br><span style="font-weight:300">para cabides</span></div>
 <div class="abs" style="right:30px;bottom:18px;font-size:20px;font-weight:300;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.5)">Foto: anúncio da loja</div>
 """)
-# Slide 4: dica de montagem de um comprador
-PASSOS=["Monte primeiro as “bandejas”.","Monte a base.","Monte as laterais e os centros.","Monte o topo separado. As duas varetas do topo parecem menores, mas é por causa dos parafusos, que deixam elas frouxas.","Encaixe as bandejas.","Está pronto :)"]
-lst="".join(f'<div style="display:flex;gap:28px;margin-bottom:34px"><div style="font-weight:700;color:#A55A41;font-size:44px;line-height:1;width:40px">{i}</div><div style="font-size:36px;line-height:1.3">{t}</div></div>' for i,t in enumerate(PASSOS,1))
+# Slide 4: duas dicas de montagem de compradores (Maira, 30/11)
+D1=["Monte primeiro as “bandejas”.","Monte a base.","Monte as laterais e os centros.","Monte o topo separado. As varetas do topo parecem menores, mas é por causa dos parafusos, que deixam elas frouxas.","Encaixe as bandejas.","Está pronto :)"]
+D2=["Separe as peças por tipo.","Monte a estrutura de cada andar (existem 3 ferrinhos menores, de 67 cm: use estes).","Monte as laterais com os 18 ferrinhos que sobraram.","Fixe as laterais com os parafusos e trave com as porquinhas, sem apertar muito.","Monte a base principal com os ferros maiores.","Fixe o 1º andar.","Adicione os demais andares e os acessórios laterais.","No final, coloque as rodinhas."]
+def lst(p): return "".join(f'<div style="display:flex;gap:18px;margin-bottom:9px"><div style="font-weight:700;color:#A55A41;font-size:27px;line-height:1.3;width:24px">{i}</div><div style="font-size:27px;line-height:1.3">{t}</div></div>' for i,t in enumerate(p,1))
+H='font-weight:700;font-size:24px;letter-spacing:.12em;color:#6F7C5E;margin:0 0 14px'
 ARTS["12h-varal-feed-4"] = page(f"""
-<div class="abs" style="left:90px;right:90px;top:120px;font-size:60px;line-height:1.1"><b>Dica de montagem</b><br><span style="font-weight:300;font-size:40px;letter-spacing:.06em">de quem já comprou</span></div>
-<div class="abs" style="left:90px;right:100px;top:380px">{lst}</div>
-<div class="abs" style="left:90px;bottom:40px;font-size:22px;font-weight:300;color:#6b5a52">Dica de um comprador, nas avaliações do anúncio no Mercado Livre</div>
+<div class="abs" style="left:80px;right:80px;top:70px;font-size:56px;line-height:1.1"><b>Dicas de montagem</b><br><span style="font-weight:300;font-size:36px;letter-spacing:.06em">de quem já comprou</span></div>
+<div class="abs" style="left:80px;right:80px;top:250px"><div style="{H}">COMPRADOR 1</div>{lst(D1)}<div style="{H};margin-top:30px">COMPRADOR 2</div>{lst(D2)}</div>
+<div class="abs" style="left:80px;bottom:30px;font-size:20px;font-weight:300;color:#6b5a52">Dicas de compradores, nas avaliações do anúncio no Mercado Livre</div>
 """, bg="#F3EDE4")
 # Slide 5: avaliacoes reais (recortes sem nome nem foto)
 def rc(f,top,left,rot,w=740): return f'<img class="abs" src="{f}" style="left:{left}px;top:{top}px;width:{w}px;transform:rotate({rot}deg);box-shadow:0 10px 28px rgba(59,42,34,.16);border-radius:10px;padding:18px;background:#fff">'
