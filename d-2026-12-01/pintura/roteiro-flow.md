@@ -24,3 +24,11 @@ Passo 8 ("espere secar para tirar a fita") aparece no take 1 (gancho); repetir o
 
 Legenda: a mesma do carrossel (legenda.md), com "Vídeo criado com IA" no fim, antes das hashtags.
 Áudio: a Maira escolhe no app (sugestão: algo leve e animado, combina com "coloque uma música").
+
+## Andamento (30/11, noite) · projeto Flow "nov. 30 - 22:07"
+- Take 01 APROVADO: "Woman reviewing paint color swatch" (de costas, câmera a ~2 m, parede branca no fundo, sofá à direita). Quadro salvo dele = imagem de "Início" dos próximos takes.
+- Método que funciona: quadro do take 01 no campo "Início" + prompt curto só com a ação. Uma ação por take. Só gerar com "pode gerar" da Maira.
+- Take 02 (ainda não gerado; créditos do Flow acabaram em 30/11): Início = quadro do take 01. Prompt aprovado:
+  Static camera, same framing. She walks to the small round side table, holds it with both hands and slowly slides it along the floor to the right side of the frame, away from the white wall. The vase and the book stay on top of the table. Calm, natural movement, realistic understated acting. No text, no captions, no dialogue, no music.
+- Take 03 (a aprovar): lona PRETA de plástico no chão, presa com fita crepe azul no rodapé.
+- Descartados: leque "baralho", take com sala espelhada, take em que ela foi até a planta.
