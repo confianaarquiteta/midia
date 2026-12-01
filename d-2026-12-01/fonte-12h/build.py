@@ -23,7 +23,9 @@ ARTS["12h-varal-feed-1"] = page("""
 """)
 # Slide 2: medidas (foto do anuncio, fundo branco igual ao da foto)
 ARTS["12h-varal-feed-2"] = page("""
-<div class="abs" style="left:0;right:0;top:30px;bottom:30px;background:url(v-medidas.png) center/contain no-repeat"></div>
+<div class="abs" style="left:0;right:0;top:20px;bottom:200px;background:url(v-medidas.png) center/contain no-repeat"></div>
+<div class="abs" style="left:0;right:0;bottom:78px;text-align:center"><div style="font-weight:700;font-size:34px;letter-spacing:.06em">TAMBÉM EM OUTROS 2 TAMANHOS</div>
+<div style="font-weight:300;font-size:30px;letter-spacing:.08em;margin-top:8px">76 x 64 cm x 1,70 m · 76 x 70 cm x 1,70 m</div></div>
 <div class="abs" style="right:30px;bottom:18px;font-size:20px;font-weight:300;color:#6b5a52">Foto: anúncio da loja</div>
 """)
 # Slide 3: suporte para cabides (recorte sem o quadro de propaganda)
