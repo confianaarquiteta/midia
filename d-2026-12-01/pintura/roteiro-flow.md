@@ -6,7 +6,9 @@ Abre com a fita saindo (o momento mais satisfatório) e fecha com o resultado.
 Mesma personagem, mesma sala e mesma cor em todos os takes: o bloco BASE vai no começo de cada prompt, sem mudar nada.
 
 BASE (colar no início de cada prompt):
-A Brazilian woman in her 30s, shoulder-length dark wavy hair tied back with a beige scarf, white t-shirt and light jeans, painting the lower half of a white wall in muted sage green (half-wall), in a bright, minimal living room with light wood floor, linen sofa, soft natural daylight, warm neutral tones. Natural, subtle expression, realistic understated acting, no exaggerated faces. Vertical 9:16, cinematic, shallow depth of field, no text, no captions, no logos, no dialogue, no music.
+A Brazilian woman in her 30s, dark wavy hair tied back in a low ponytail, white t-shirt and light jeans, in a cozy, lived-in living room: a plain white wall, a linen sofa with textured cushions, a small wooden side table with a ceramic vase and a book, a jute rug on a light wood floor, a green plant in a basket, soft natural daylight, warm neutral tones.
+
+Decisões da Maira (30/11): cabelo amarrado (rabo de cavalo baixo) em TODOS os takes; sem lenço; sem verde-sálvia (cor da pintura a definir, trocar "sage green" nos takes 4 a 7); parede branca antes de pintar; no take 2 a sala está decorada (sofá, mesinha, tapete, planta), os móveis saem no take 3. Take 2 por cima do ombro, rosto só de perfil, leque em primeiro plano. Começar pelo take 2. Natural, subtle expression, realistic understated acting, no exaggerated faces. Vertical 9:16, cinematic, shallow depth of field, no text, no captions, no logos, no dialogue, no music.
 
 | # | Etapa | Texto na tela (eu coloco na edição) | Ação do take (colar depois da BASE) |
 |---|---|---|---|
