@@ -6,22 +6,16 @@ Capa: prato cinza (imagem da Maira) + "Você não precisa de um motivo pra usar 
 Fontes: Fraunces nos títulos, Inter no resto (Maira, 02/12: "esquece a Poppins").
 Story (Maira posta pelo celular, com figurinha do link): 9h-faqueiro-story-link.jpg
 
-#publi Esse jogo fica lindo tanto em ocasiões especiais quanto num simples café da manhã… são os detalhes que fazem a diferença 🤎
+LEGENDA FINAL escrita pela Maira (02/12 à noite):
 
-Não digo só por estética… o luxo na arquitetura é igual ao luxo na vida: é ter em casa aquilo que te deixa feliz.
+#publi Eu acho que esses detalhes fazem a diferença no nosso dia a dia. Tomar café com talher bonito, numa terça qualquer... Não digo só por estética… o luxo na arquitetura é igual ao luxo na vida: é ter em casa aquilo que te deixa feliz.
 
-É o faqueiro dourado Belifou, 24 peças em aço inox:
+E esse faqueiro dourado, da Belifou, é perfeito! Com 24 peças em aço inox, ele vem com:
 -6 facas
 -6 garfos
 -6 colheres
 -6 colheres pequenas
--vai na lava-louças
 
-Nota 4,9 e mais de 1000 vendidos. Hoje sai por R$ 45,99 (o preço pode mudar).
+Comenta QUERO que eu te mando o link. Beijo da Arqui 🤎
 
-Comenta QUERO que eu te mando o link
-
-Beijo da Arqui 🤎
-
-Imagens ilustrativas criadas com IA.
 #mesaposta #talheresdourados #faqueiro #mesadenatal #decoracao #DicaDaArqui #confianaarquiteta
