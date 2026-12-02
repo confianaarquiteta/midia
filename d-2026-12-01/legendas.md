@@ -7,6 +7,7 @@ Capa: imagem da varanda enviada pela Maira (IA, produto fiel ao anúncio), "Hoje
 Tamanhos no anúncio: 76x64x1,7 m, 76x70x1,7 m e 76x73x1,6 m (R$ 78,90 é o de 76x73x1,6). Ficha: 73 cm de largura, 1,60 m de altura, aço e plástico, até 10 kg. Descrição: 4 rodinhas, suporte para cabides, barra para sapatos, dobrável.
 
 Legenda FINAL escrita pela Maira (30/11, versão 2), com a correção pedida por ela em 01/12 ("+10 mil vendidos e +100 mil opiniões"). APROVADO pela Maira em 01/12 para 02/12 às 12h; agendamento PAUSADO: Maira refazendo a capa no ChatGPT.
+PUBLICADO em 02/12 18h (media 17993154044917439).
 
 #publi Olha esse varal de piso! Tem 3 andares e mede 1,60 a 1,70m de altura, cabe muita coisaaa 🤎 chega de sofrer com roupa acumulada
 
