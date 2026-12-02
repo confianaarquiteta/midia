@@ -4,7 +4,7 @@ Sem stories para itens da fila (Maira, 29/11).
 ## 12h · já combinado em 01/12 (não refeito)
 Varal KONTUZ (aprovado, aguardando a capa nova da Maira) ou Reels Pantone Aqua Splash (pasta pantone/, aguardando as imagens do ChatGPT). A Maira decide qual sai.
 
-## 18h30 · Carrossel 5 slides · Crescimento "A Arqui resolve": árvore de Natal em sala pequena (18h30-crescimento-1 a 5 + 18h30-story)
+## (REPROVADO pela Maira em 02/12: "não gostei"; substituído por arvores/) 18h30 · Carrossel 5 slides · Crescimento "A Arqui resolve": árvore de Natal em sala pequena (18h30-crescimento-1 a 5 + 18h30-story)
 Sem #publi (sem produto nem link). Fotos Unsplash: Jasmin Friesen (capa, espelho, luz), R. G (poltrona), Jonas Allert (último).
 Dicas são opinião da Arqui (sem medida técnica): Maira confere antes do ok.
 Áudio sugerido (ela escolhe no app): "Last Christmas" instrumental (em alta na temporada) ou outra música de Natal calma.
