@@ -57,7 +57,7 @@ A["18h30-story"] = page(f"""{bg('a-capa.jpg', '40% center')}{TOPG % 760}
 {cred('Foto: Jasmin Friesen / Unsplash')}""", h=1920)
 
 # ---------- 21h venda: faqueiro dourado Belifou (fila da Maira, sem story) ----------
-A["21h-faqueiro-feed-1"] = page(f"""<div class="abs" style="inset:0;background:url(f-bege.png) 50% center/auto 100%"></div>{TOPG % 430}
+A["21h-faqueiro-feed-1"] = page(f"""<div class="abs" style="inset:0;background:url(f-mulher.png) center 70%/cover"></div>{TOPG % 460}
 <div class="abs w" style="left:72px;right:72px;top:64px;text-align:left">
 <div class="fr" style="font-size:66px;line-height:1.1">Você não precisa<br>de um motivo pra usar<br>esses talheres…</div></div>
 {cred('Imagem ilustrativa')}""")
