@@ -57,10 +57,10 @@ A["18h30-story"] = page(f"""{bg('a-capa.jpg', '40% center')}{TOPG % 760}
 {cred('Foto: Jasmin Friesen / Unsplash')}""", h=1920)
 
 # ---------- 21h venda: faqueiro dourado Belifou (fila da Maira, sem story) ----------
-A["21h-faqueiro-feed-1"] = page(f"""<div class="abs" style="inset:0;background:url(f-mesa.jpg) 55% center/auto 100%"></div>{TOPG % 360}
+A["21h-faqueiro-feed-1"] = page(f"""<div class="abs" style="inset:0;background:url(f-prato.png) 62% center/auto 100%"></div>{TOPG % 360}
 <div class="abs w" style="left:0;right:0;top:80px;text-align:center">
 <div class="fr" style="font-size:74px;line-height:1.08">Talher dourado<br>no dia a dia?</div></div>
-{cred('Foto: anúncio da loja')}""")
+{cred('Imagem ilustrativa')}""")
 A["21h-faqueiro-feed-2"] = page(f"""
 <div class="abs" style="left:0;right:0;top:80px;text-align:center">
 <div class="fr" style="font-size:80px">24 peças</div>
