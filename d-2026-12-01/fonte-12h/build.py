@@ -18,9 +18,9 @@ ARTS = {}
 # Capa: imagem da Maira (varanda, IA), sangrada; texto no chao com degrade
 ARTS["12h-varal-feed-1"] = page("""
 <div class="abs" style="inset:0;background:url(v-varanda.png) center/cover"></div>
-<div class="abs" style="left:0;right:0;top:0;height:360px;background:linear-gradient(rgba(45,28,18,.66),rgba(45,28,18,.38) 60%,rgba(45,28,18,0))"></div>
-<div class="abs w fr" style="left:0;right:0;top:58px;text-align:center;font-size:60px;line-height:1.1">3 andares de varal num cantinho…</div>
-<div class="abs w" style="left:0;right:0;top:150px;text-align:center;font-weight:400;font-size:38px;letter-spacing:.12em">HOJE POR R$ 78,90</div>
+<div class="abs" style="left:0;right:0;top:0;height:430px;background:linear-gradient(rgba(45,28,18,.66),rgba(45,28,18,.38) 60%,rgba(45,28,18,0))"></div>
+<div class="abs w fr" style="left:0;right:0;top:58px;text-align:center;font-size:60px;line-height:1.1">Finalmente, um varal para<br>quem mora em apartamento!</div>
+<div class="abs w" style="left:0;right:0;top:220px;text-align:center;font-weight:400;font-size:38px;letter-spacing:.12em">HOJE POR R$ 78,90</div>
 <div class="abs w" style="right:30px;bottom:22px;font-size:20px;font-weight:300;opacity:.95;text-shadow:0 1px 6px rgba(0,0,0,.6)">Imagem ilustrativa criada com IA</div>
 """)
 # Slide 2: medidas (foto do anuncio, fundo branco igual ao da foto)
