@@ -57,10 +57,11 @@ A["18h30-story"] = page(f"""{bg('a-capa.jpg', '40% center')}{TOPG % 760}
 {cred('Foto: Jasmin Friesen / Unsplash')}""", h=1920)
 
 # ---------- 21h venda: faqueiro dourado Belifou (fila da Maira, sem story) ----------
-A["21h-faqueiro-feed-1"] = page(f"""<div class="abs" style="inset:0;background:url(f-mulher.png) center 70%/cover"></div>{TOPG % 460}
-<div class="abs" style="right:36px;top:560px;width:320px;height:320px;border-radius:50%;border:6px solid #F3EDE4;box-shadow:0 10px 30px rgba(0,0,0,.28);background:url(f-bege.png) 50% 55%/150% auto"></div>
+A["21h-faqueiro-feed-1"] = page(f"""<div class="abs" style="inset:0;background:url(f-prato.png) 62% center/auto 100%"></div>{TOPG % 360}
 <div class="abs w" style="left:72px;right:72px;top:64px;text-align:left">
 <div class="fr" style="font-size:66px;line-height:1.1">Você não precisa<br>de um motivo pra usar<br>esses talheres…</div></div>
+<div class="abs" style="left:0;right:0;bottom:0;height:300px;background:linear-gradient(rgba(30,25,22,0),rgba(30,25,22,.55))"></div>
+<div class="abs w" style="left:0;right:60px;bottom:96px;text-align:right;font-size:40px;font-weight:400;letter-spacing:.04em">De <s style="font-weight:300;opacity:.85">R$ 75,84</s> por R$ 45,99 hoje</div>
 {cred('Imagem ilustrativa')}""")
 A["21h-faqueiro-feed-2"] = page(f"""
 <div class="abs" style="left:0;right:0;top:80px;text-align:center">
