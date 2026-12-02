@@ -9,7 +9,7 @@ BASE = """<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{font-family:Fr;src:url(fraunces-latin-600-normal.woff2)}
 .fr{font-family:Fr;font-weight:600;letter-spacing:-.01em}
 *{margin:0;padding:0;box-sizing:border-box}
-body{width:1080px;height:1350px;overflow:hidden;font-family:P;position:relative;background:%(bg)s;color:#3B2A22}
+body{width:1080px;height:1350px;overflow:hidden;font-family:Inter,sans-serif;position:relative;background:%(bg)s;color:#3B2A22}
 .abs{position:absolute}
 .w{color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.35)}
 </style></head><body>%(body)s</body></html>"""
