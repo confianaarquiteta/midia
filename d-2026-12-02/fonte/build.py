@@ -83,6 +83,15 @@ A["21h-faqueiro-feed-5"] = page(f"""<div class="abs" style="inset:0;background:u
 <div class="abs w" style="left:0;right:0;bottom:96px;text-align:center;font-size:46px;font-weight:400">Comenta QUERO <span style="font-weight:300">para receber o link 🤎</span></div>
 {cred('Imagem ilustrativa')}""")
 
+A["faqueiro-story"] = page(f"""<div class="abs" style="inset:0;background:url(f-prato.png) 62% center/auto 100%"></div>{TOPG % 760}
+<div class="abs w" style="left:72px;top:120px;font-size:28px;font-weight:300;letter-spacing:.06em">#publi</div>
+<div class="abs w" style="left:72px;right:72px;top:200px;text-align:left">
+<div class="fr" style="font-size:84px;line-height:1.1">Você não precisa<br>de um motivo pra usar<br>esses talheres…</div></div>
+<div class="abs" style="left:0;right:0;bottom:0;height:520px;background:linear-gradient(rgba(30,25,22,0),rgba(30,25,22,.6))"></div>
+<div class="abs w" style="left:0;right:0;bottom:230px;text-align:center;font-size:54px;font-weight:400;letter-spacing:.03em">De <s style="font-weight:300;opacity:.85">R$ 75,84</s> por <b style="font-weight:700">R$ 45,99</b> hoje</div>
+<div class="abs w" style="left:0;right:0;bottom:170px;text-align:center;font-size:28px;font-weight:300;letter-spacing:.1em">preço de hoje, pode mudar</div>
+{cred('Imagem ilustrativa')}""", h=1920)
+
 async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch()
