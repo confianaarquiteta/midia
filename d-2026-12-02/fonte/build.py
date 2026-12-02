@@ -73,9 +73,15 @@ A["21h-faqueiro-feed-3"] = page(f"""
 <div class="abs" style="left:0;right:0;top:70px;text-align:center">
 <div class="fr" style="font-size:72px">As medidas</div>
 <div style="font-weight:300;font-size:30px;margin-top:6px">aço inox · vai na lava-louças</div></div>
-<div class="abs" style="left:110px;right:110px;top:230px;height:860px;background:url(f-medidas.jpg) center/contain no-repeat"></div>
-<div class="abs" style="left:0;right:0;bottom:100px;text-align:center;font-size:44px;font-weight:400">Comenta QUERO <span style="font-weight:300">para receber o link 🤎</span></div>
+<div class="abs" style="left:110px;right:110px;top:230px;height:960px;background:url(f-medidas.jpg) center/contain no-repeat"></div>
 {cred('Foto: anúncio da loja', '#8a7a70')}""")
+
+A["21h-faqueiro-feed-4"] = page(f"""<div class="abs" style="inset:0;background:url(f-bege.png) 45% center/auto 100%"></div>
+{cred('Imagem ilustrativa')}""")
+A["21h-faqueiro-feed-5"] = page(f"""<div class="abs" style="inset:0;background:url(f-salada.png) 52% center/auto 100%"></div>
+<div class="abs" style="left:0;right:0;bottom:0;height:340px;background:linear-gradient(rgba(45,28,18,0),rgba(45,28,18,.6))"></div>
+<div class="abs w" style="left:0;right:0;bottom:96px;text-align:center;font-size:46px;font-weight:400">Comenta QUERO <span style="font-weight:300">para receber o link 🤎</span></div>
+{cred('Imagem ilustrativa')}""")
 
 async def main():
     async with async_playwright() as p:
