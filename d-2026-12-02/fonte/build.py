@@ -8,7 +8,7 @@ BASE = """<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{font-family:P;src:url(file://%(F)sPoppins-Bold.ttf);font-weight:700}
 @font-face{font-family:Fr;src:url(fraunces-latin-600-normal.woff2)}
 *{margin:0;padding:0;box-sizing:border-box}
-body{width:%(w)spx;height:%(h)spx;overflow:hidden;font-family:P;position:relative;background:%(bg)s;color:#3B2A22}
+body{width:%(w)spx;height:%(h)spx;overflow:hidden;font-family:Inter,sans-serif;position:relative;background:%(bg)s;color:#3B2A22}
 .abs{position:absolute}
 .w{color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.45)}
 .fr{font-family:Fr;font-weight:600;letter-spacing:-.01em}
@@ -64,15 +64,15 @@ A["21h-faqueiro-feed-1"] = page(f"""<div class="abs" style="inset:0;background:u
 A["21h-faqueiro-feed-2"] = page(f"""
 <div class="abs" style="left:0;right:0;top:80px;text-align:center">
 <div class="fr" style="font-size:80px">24 peças</div>
-<div style="font-weight:700;font-size:40px;letter-spacing:.04em;margin-top:6px">HOJE POR R$ 45,99</div></div>
+<div style="font-weight:400;font-size:40px;letter-spacing:.12em;margin-top:10px">HOJE POR R$ 45,99</div></div>
 <div class="abs" style="left:90px;right:90px;top:300px;height:960px;background:url(f-branco.jpg) center/contain no-repeat"></div>
 {cred('Foto: anúncio da loja', '#8a7a70')}""")
 A["21h-faqueiro-feed-3"] = page(f"""
 <div class="abs" style="left:0;right:0;top:70px;text-align:center">
 <div class="fr" style="font-size:72px">As medidas</div>
-<div class="sp" style="font-size:26px;margin-top:6px">aço inox · vai na lava-louças</div></div>
+<div style="font-weight:300;font-size:30px;margin-top:6px">aço inox · vai na lava-louças</div></div>
 <div class="abs" style="left:110px;right:110px;top:230px;height:860px;background:url(f-medidas.jpg) center/contain no-repeat"></div>
-<div class="abs" style="left:0;right:0;bottom:100px;text-align:center;font-size:44px"><b>Comenta QUERO</b> <span style="font-weight:300">para receber o link 🤎</span></div>
+<div class="abs" style="left:0;right:0;bottom:100px;text-align:center;font-size:44px;font-weight:400">Comenta QUERO <span style="font-weight:300">para receber o link 🤎</span></div>
 {cred('Foto: anúncio da loja', '#8a7a70')}""")
 
 async def main():
