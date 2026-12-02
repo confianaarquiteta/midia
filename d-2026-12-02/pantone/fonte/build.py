@@ -13,16 +13,18 @@ CARD=f"""<div class="a" style="left:390px;top:700px;width:300px;height:420px;bac
 <div style="height:290px;background:{AQ}"></div><div style="padding:16px 22px;color:#222">
 <div style="font-weight:700;font-size:30px;letter-spacing:.02em">AQUA SPLASH</div>
 <div style="font-weight:400;font-size:22px">14-4812</div><div style="font-weight:300;font-size:20px;letter-spacing:.06em">COR DO ANO 2027</div></div></div>"""
-def foto(src,extra=""): return f"<html><head>{CSS}</head><body><div class='a' style=\"inset:0;background:url('file://{os.path.abspath(src)}') center/cover\"></div>{extra}</body></html>"
+def foto(src,extra="",pos="50%"): return f"<html><head>{CSS}</head><body><div class='a' style=\"inset:0;background:url('file://{os.path.abspath(src)}') {pos} center/cover\"></div>{extra}</body></html>"
 HOOK="""<div class="a" style="left:0;right:0;top:0;height:560px;background:linear-gradient(rgba(30,20,14,.55),rgba(30,20,14,0))"></div>
 <div class="a w" style="left:0;right:0;top:230px;text-align:center;font-size:70px;line-height:1.1"><b>A cor de 2027</b><br><span style="font-weight:300">chegou…</span></div>"""
-IA='<div class="a w" style="right:36px;bottom:300px;font-size:24px;font-weight:300">Imagens criadas com IA</div>'
+IA='<div class="a w" style="right:36px;bottom:300px;font-size:24px;font-weight:300">Imagens ilustrativas</div>'
 FIM=f"<html><head>{CSS}</head><body style='background:{AQ}'><div class='a' style='left:80px;right:80px;top:700px;text-align:center;color:#2f2a26'><div style='font-size:76px;line-height:1.1'><b>Você usaria</b><br><span style='font-weight:300'>a Aqua Splash?</span></div><div style='font-size:44px;margin-top:50px'><b>Comenta aqui</b> 🤎</div><div style='font-weight:300;font-size:26px;letter-spacing:.1em;margin-top:60px'>@CONFIANAARQUITETA</div></div></body></html>"
 async def main():
     fotos=sorted(glob.glob("fotos/*.*"))
     if not fotos: sys.exit("sem fotos em fonte/fotos/")
     os.makedirs("frames",exist_ok=True)
-    pages=[("f00",foto(fotos[0],HOOK+CARD+IA))]+[(f"f{i:02d}",foto(f,CARD+IA)) for i,f in enumerate(fotos[1:],1)]+[("f99",FIM)]
+    NOME='<div class="a" style="left:70px;width:520px;top:330px;color:#3B2A22"><div style="font-weight:700;font-size:72px;line-height:1.05">AQUA<br>SPLASH</div><div style="font-weight:300;font-size:30px;letter-spacing:.12em;margin-top:14px">14-4812<br>TOM APROXIMADO</div></div>'
+    pages=[("f00",foto(fotos[0],HOOK+CARD+IA))]+[(f"f{i:02d}",foto(f,CARD+IA)) for i,f in enumerate(fotos[1:-1],1)]+[("f98",foto(fotos[-1],NOME,"40%")),("f99",FIM)]
+    # a ultima foto (amostra na mao) entra sem o cartao, com o nome da cor
     async with async_playwright() as p:
         b=await p.chromium.launch()
         for n,h in pages:
@@ -30,7 +32,7 @@ async def main():
             await pg.goto(f"file://{D}/frames/{n}.html"); await pg.wait_for_timeout(500)
             await pg.screenshot(path=f"frames/{n}.jpg",type="jpeg",quality=92); await pg.close()
         await b.close()
-    durs=[2.2]+[0.8]*(len(pages)-2)+[2.5]
+    durs=[2.2]+[0.8]*(len(pages)-3)+[1.8,2.5]
     with open("frames/list.txt","w") as f:
         for (n,_),d in zip(pages,durs): f.write(f"file '{n}.jpg'\nduration {d}\n")
         f.write(f"file '{pages[-1][0]}.jpg'\n")
