@@ -61,7 +61,7 @@ A["21h-faqueiro-feed-1"] = page(f"""<div class="abs" style="inset:0;background:u
 <div class="abs w" style="left:72px;right:72px;top:64px;text-align:left">
 <div class="fr" style="font-size:66px;line-height:1.1">Você não precisa<br>de um motivo pra usar<br>esses talheres…</div></div>
 <div class="abs" style="left:0;right:0;bottom:0;height:300px;background:linear-gradient(rgba(30,25,22,0),rgba(30,25,22,.55))"></div>
-<div class="abs w" style="left:0;right:60px;bottom:96px;text-align:right;font-size:40px;font-weight:400;letter-spacing:.04em">De <s style="font-weight:300;opacity:.85">R$ 75,84</s> por R$ 45,99 hoje</div>
+<div class="abs w" style="left:0;right:60px;bottom:96px;text-align:right;font-size:46px;font-weight:400;letter-spacing:.03em">De <s style="font-weight:300;opacity:.85">R$ 75,84</s> por <b style="font-weight:700">R$ 45,99</b> hoje</div>
 {cred('Imagem ilustrativa')}""")
 A["21h-faqueiro-feed-2"] = page(f"""
 <div class="abs" style="left:0;right:0;top:80px;text-align:center">
