@@ -16,8 +16,8 @@ P = [("p1.jpg","Mondial Pratic 10i","10 xícaras · arroz e legumes","R$ 194,90"
 A = {}
 grid = "".join(f'<div class="abs" style="left:{60+(i%2)*490}px;top:{390+(i//2)*470}px;width:470px;height:470px;background:url({f}) center/contain no-repeat"></div>' for i,(f,*_) in enumerate(P))
 A["12h-panelas-1"] = BASE % f"""<div class="abs" style="left:72px;right:72px;top:80px">
-<div class="fr" style="font-size:76px;line-height:1.08">Panelas elétricas<br>mais vendidas…</div>
-<div style="font-size:32px;font-weight:300;margin-top:16px">4 opções com nota 4,7 ou mais</div></div>{grid}{CRED % 'Fotos: anúncios das lojas'}"""
+<div class="fr" style="font-size:76px;line-height:1.08">4 panelas elétricas<br>mais vendidas</div>
+<div style="font-size:32px;font-weight:300;margin-top:16px">todas com nota 4,7 ou mais</div></div>{grid}{CRED % 'Fotos: anúncios das lojas'}"""
 for i,(f,n,sub,pr) in enumerate(P,1):
     A[f"12h-panelas-{i+1}"] = BASE % f"""<div class="abs" style="left:72px;right:72px;top:80px">
 <div class="fr" style="font-size:68px;line-height:1.1">{i}. {n}</div>
