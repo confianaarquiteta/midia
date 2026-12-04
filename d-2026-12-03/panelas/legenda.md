@@ -1,3 +1,4 @@
+PUBLICADO em 04/12 8h30 (media 18148425547606338)
 # 03/12 · Carrossel 6 slides · Top 4 panelas elétricas (links da Maira) · legenda final da Maira · aguarda horário
 Links: Mondial Pratic 10i https://meli.la/2pzTq9C · Elgin Rizzo 5 xícaras https://meli.la/2EiauiR · Agratto Inox 10X https://meli.la/2XVVSXr · Elgin Visio Rice Glass https://meli.la/2VnCmuH
 Em 02/12 à noite: Mondial R$ 194,90 (de 366,90; 4,8; +10 mil; 12.669 opiniões; ganhos 5%) · Rizzo R$ 129,47 (de 166; 4,8; +10 mil; 12.570 opiniões) · Agratto R$ 188,60 (de 229,41; 4,7; +1000; 1.408 opiniões; ganhos 5%) · Visio R$ 239,70 (sem desconto; 4,8; +1000; 3.346 opiniões; ganhos 5%)
