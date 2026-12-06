@@ -1,3 +1,5 @@
+PUBLICADO em 06/12 16h (media 18050069150893446)
+
 # 06/12 (domingo) 16h · Carrossel 5 slides quadrados (1:1) · Kit de decoração pronto Up2u · AGUARDA OK DA MAIRA
 Pedido da Maira em 06/12 ("link que vem kit de decoração pronto", 16h).
 Link: https://meli.la/13RaWLx (versão lisa) · hoje R$ 106,09 (de R$ 115,50, 8%: desconto não é gancho) · 4,8 com 100 opiniões, +100 vendidos · ganhos 12% · vendido por Up2u Home Decor (MercadoLíder Gold)
