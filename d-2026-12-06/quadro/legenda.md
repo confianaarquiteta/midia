@@ -1,3 +1,5 @@
+PUBLICADO em 06/12 12h (media 18389208769234163)
+
 # 06/12 (domingo) · Carrossel 3 slides · Quadro acrílico "Tudo aqui já foi uma oração" (Deliluz) · APROVADO pela Maira em 05/12, agendado para 06/12 12h
 Pedido da Maira em 05/12 ("postar amanhã"). Horário sugerido: 12h (no lugar do aparador da fila, que passa para outro dia).
 Link: https://meli.la/2AttF8F · hoje R$ 146,90 (de R$ 156,90, só 6%: desconto não é gancho) · 4,9 com 103 opiniões, +1000 vendidos · ganhos extras 20%
