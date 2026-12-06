@@ -20,19 +20,12 @@ def foot(light=True, pub=True):
     return f'<div class="abs" style="left:32px;right:32px;bottom:22px;font-size:20px;font-weight:300;display:flex;justify-content:space-between;{s}"><span>{"#publi" if pub else ""}</span><span>Foto: anúncio da loja</span></div>'
 J = {}
 J["12h-quadro-feed-1"] = page(bg("q-madeira.jpg","center top") + foot(False))
-J["12h-quadro-feed-2"] = page(bg("q-aparador.jpg","30% center") + LIGHT % 360 + '''
-<div class="abs d" style="left:72px;right:72px;top:74px">
-<div class="fr" style="font-size:64px;line-height:1.1">No aparador, na estante,<br>no cantinho de oração</div>
-<div style="font-size:30px;font-weight:300;margin-top:14px">Acrílico + placa de cerâmica · 15 x 15 cm</div></div>''' + foot(False))
-J["12h-quadro-feed-3"] = page(bg("q-mao.jpg","center 70%") + DARK % 420 + '''
-<div class="abs w" style="left:72px;right:72px;top:70px">
-<div class="fr" style="font-size:66px;line-height:1.08">Feito à mão</div>
-<div style="font-size:30px;font-weight:300;margin-top:12px">Cada peça pode ter pequenas variações</div>
-<div style="font-size:30px;font-weight:300;margin-top:6px">Hoje por <b style="font-weight:600">R$ 146,90</b></div></div>''' + foot())
-J["12h-quadro-feed-4"] = page(bg("q-pampas.jpg") + DARK % 380 + '''
-<div class="abs w" style="left:0;right:0;top:80px;text-align:center">
-<div class="fr" style="font-size:66px;line-height:1.1">Um presente que emociona</div>
-<div style="font-size:34px;font-weight:400;margin-top:16px">Comenta QUERO <span style="font-weight:300">que eu te mando o link 🤎</span></div></div>''' + foot())
+J["12h-quadro-feed-2"] = page(bg("q-mao.jpg","center 70%") + DARK % 420 + '''
+<div class="abs w" style="left:72px;right:72px;top:72px">
+<div style="font-size:44px;font-weight:300;line-height:1.3">Decoração super fofa e elegante, feita em pedra e emoldurada em acrílico | 15 x 15 cm</div></div>''' + foot())
+J["12h-quadro-feed-3"] = page(bg("q-aparador.jpg","30% center") + LIGHT % 340 + '''
+<div class="abs d" style="left:72px;right:72px;top:76px">
+<div style="font-size:44px;font-weight:300;line-height:1.3">Fica linda em qualquer<br>cantinho da sua casa</div></div>''' + foot(False))
 J["12h-quadro-story-link"] = page(bg("q-mao.jpg","center") + DARK % 900 + '''
 <div class="abs w" style="left:80px;right:80px;top:200px">
 <div class="fr" style="font-size:88px;line-height:1.07">Para a casa que<br>nasceu de uma<br>oração…</div>
