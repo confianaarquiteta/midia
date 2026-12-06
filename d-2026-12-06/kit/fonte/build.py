@@ -19,9 +19,9 @@ def foot(light=True, pub=True):
     s = "color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.7)" if light else "color:#6b5a52"
     return f'<div class="abs" style="left:32px;right:32px;bottom:22px;font-size:20px;font-weight:300;display:flex;justify-content:space-between;{s}"><span>{"#publi" if pub else ""}</span><span>Foto: anúncio da loja</span></div>'
 J = {}
-J["16h-kit-feed-1"] = page(bg("k-vela.jpg","center") + DARK % 420 + '''
+J["16h-kit-feed-1"] = page(bg("k-vela.jpg","center") + DARK % 360 + '''
 <div class="abs w" style="left:72px;right:72px;top:70px">
-<div class="fr" style="font-size:66px;line-height:1.1">Duvido que você achou<br>que vendia isso no<br>Mercado Livre…</div></div>''' + foot())
+<div style="font-size:56px;font-weight:300;line-height:1.25">Kit pronto de decoração:<br>pra que melhor?</div></div>''' + foot())
 J["16h-kit-feed-2"] = page(bg("k-sala.jpg","center") + LIGHT % 360 + '''
 <div class="abs d" style="left:72px;right:72px;top:72px">
 <div style="font-size:44px;font-weight:300;line-height:1.3">Livro decorativo, vaso de vidro com planta<br>e colar de mesa: a composição já vem pronta</div></div>''' + foot(False))
@@ -33,8 +33,8 @@ J["16h-kit-feed-4"] = page(bg("k-caixa.jpg","center") + LIGHT % 300 + '''
 <div style="font-size:44px;font-weight:300;line-height:1.3">Um presente lindo para o Natal<br>Hoje por <b style="font-weight:600">R$ 106,09</b></div></div>''' + foot(False))
 J["16h-kit-story-link"] = page(bg("k-vela.jpg","center") + DARK % 900 + '''
 <div class="abs w" style="left:80px;right:80px;top:200px">
-<div class="fr" style="font-size:80px;line-height:1.08">Duvido que você achou<br>que vendia isso no<br>Mercado Livre…</div>
-<div style="font-size:44px;font-weight:300;margin-top:26px">Kit de decoração pronto<br>Hoje por <b style="font-weight:600">R$ 106,09</b></div>
+<div style="font-size:66px;font-weight:300;line-height:1.25">Kit pronto de decoração:<br>pra que melhor?</div>
+<div style="font-size:44px;font-weight:300;margin-top:26px">Hoje por <b style="font-weight:600">R$ 106,09</b></div>
 <div style="font-size:30px;font-weight:300;margin-top:12px">Preço de hoje, pode mudar</div></div>''' + foot().replace("bottom:22px","bottom:36px"), h=1920)
 async def main():
     async with async_playwright() as p:
