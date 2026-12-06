@@ -22,7 +22,7 @@ J = {}
 J["12h-quadro-feed-1"] = page(bg("q-madeira.jpg","center top") + foot(False))
 J["12h-quadro-feed-2"] = page(bg("q-mao.jpg","center 70%") + DARK % 420 + '''
 <div class="abs w" style="left:72px;right:72px;top:72px">
-<div style="font-size:44px;font-weight:300;line-height:1.3">Decoração super fofa e elegante, feita em cerâmica e emoldurada em acrílico | 15 x 15 cm</div></div>''' + foot())
+<div style="font-size:44px;font-weight:300;line-height:1.3">Decoração super fofa e elegante,<br>feita em cerâmica e emoldurada<br>em acrílico | 15&nbsp;x&nbsp;15&nbsp;cm</div></div>''' + foot())
 J["12h-quadro-feed-3"] = page(bg("q-aparador.jpg","30% center") + LIGHT % 340 + '''
 <div class="abs d" style="left:72px;right:72px;top:76px">
 <div style="font-size:44px;font-weight:300;line-height:1.3">Fica linda em qualquer<br>cantinho da sua casa</div></div>''' + foot(False))
