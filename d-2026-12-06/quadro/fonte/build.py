@@ -23,12 +23,12 @@ J["12h-quadro-feed-1"] = page(bg("q-madeira.jpg","center top") + foot(False))
 J["12h-quadro-feed-2"] = page(bg("q-aparador.jpg","30% center") + LIGHT % 360 + '''
 <div class="abs d" style="left:72px;right:72px;top:74px">
 <div class="fr" style="font-size:64px;line-height:1.1">No aparador, na estante,<br>no cantinho de oração</div>
-<div style="font-size:30px;font-weight:300;margin-top:14px">acrílico + placa de cerâmica · 15 x 15 cm</div></div>''' + foot(False))
+<div style="font-size:30px;font-weight:300;margin-top:14px">Acrílico + placa de cerâmica · 15 x 15 cm</div></div>''' + foot(False))
 J["12h-quadro-feed-3"] = page(bg("q-mao.jpg","center 70%") + DARK % 420 + '''
 <div class="abs w" style="left:72px;right:72px;top:70px">
 <div class="fr" style="font-size:66px;line-height:1.08">Feito à mão</div>
-<div style="font-size:30px;font-weight:300;margin-top:12px">cada peça pode ter pequenas variações</div>
-<div class="sp" style="font-size:28px;margin-top:18px">hoje por <b style="font-weight:600">R$ 146,90</b></div></div>''' + foot())
+<div style="font-size:30px;font-weight:300;margin-top:12px">Cada peça pode ter pequenas variações</div>
+<div style="font-size:30px;font-weight:300;margin-top:6px">Hoje por <b style="font-weight:600">R$ 146,90</b></div></div>''' + foot())
 J["12h-quadro-feed-4"] = page(bg("q-pampas.jpg") + DARK % 380 + '''
 <div class="abs w" style="left:0;right:0;top:80px;text-align:center">
 <div class="fr" style="font-size:66px;line-height:1.1">Um presente que emociona</div>
@@ -36,8 +36,8 @@ J["12h-quadro-feed-4"] = page(bg("q-pampas.jpg") + DARK % 380 + '''
 J["12h-quadro-story-link"] = page(bg("q-mao.jpg","center") + DARK % 900 + '''
 <div class="abs w" style="left:80px;right:80px;top:200px">
 <div class="fr" style="font-size:88px;line-height:1.07">Para a casa que<br>nasceu de uma<br>oração…</div>
-<div style="font-size:46px;font-weight:400;margin-top:26px">hoje por <b style="font-weight:700">R$ 146,90</b></div>
-<div style="font-size:30px;font-weight:300;margin-top:12px">preço de hoje, pode mudar</div></div>''' + foot().replace("bottom:22px","bottom:36px"), h=1920)
+<div style="font-size:46px;font-weight:400;margin-top:26px">Hoje por <b style="font-weight:700">R$ 146,90</b></div>
+<div style="font-size:30px;font-weight:300;margin-top:12px">Preço de hoje, pode mudar</div></div>''' + foot().replace("bottom:22px","bottom:36px"), h=1920)
 async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch()
