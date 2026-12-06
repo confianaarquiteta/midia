@@ -19,18 +19,23 @@ def foot(light=True, pub=True):
     s = "color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.7)" if light else "color:#6b5a52"
     return f'<div class="abs" style="left:32px;right:32px;bottom:22px;font-size:20px;font-weight:300;display:flex;justify-content:space-between;{s}"><span>{"#publi" if pub else ""}</span><span>Foto: anúncio da loja</span></div>'
 J = {}
-J["16h-kit-feed-1"] = page(bg("k-vela.jpg","center") + DARK % 360 + '''
-<div class="abs w" style="left:72px;right:72px;top:70px">
-<div style="font-size:56px;font-weight:300;line-height:1.25">Kit pronto de decoração:<br>pra que melhor?</div></div>''' + foot())
-J["16h-kit-feed-2"] = page(bg("k-sala.jpg","center") + LIGHT % 360 + '''
-<div class="abs d" style="left:72px;right:72px;top:72px">
-<div style="font-size:44px;font-weight:300;line-height:1.3">Livro decorativo, vaso de vidro com planta<br>e colar de mesa: a composição já vem pronta</div></div>''' + foot(False))
-J["16h-kit-feed-3"] = page(bg("k-detalhe.jpg","center") + DARK % 360 + '''
-<div class="abs w" style="left:72px;right:72px;top:72px">
-<div style="font-size:44px;font-weight:300;line-height:1.3">Na mesa de centro, no aparador,<br>no rack ou na estante</div></div>''' + foot())
-J["16h-kit-feed-4"] = page(bg("k-caixa.jpg","center") + LIGHT % 300 + '''
-<div class="abs d" style="left:72px;right:72px;top:72px">
-<div style="font-size:44px;font-weight:300;line-height:1.3">Um presente lindo para o Natal<br>Hoje por <b style="font-weight:600">R$ 106,09</b></div></div>''' + foot(False))
+SQ = 1080
+J["16h-kit-feed-1"] = page(bg("k-vela.jpg","center") + DARK % 330 + '''
+<div class="abs w" style="left:64px;right:64px;top:60px">
+<div style="font-size:54px;font-weight:300;line-height:1.25">Kit pronto de decoração:<br>pra que melhor?</div></div>''' + foot(), h=SQ)
+J["16h-kit-feed-2"] = page(bg("k-sala.jpg","center") + LIGHT % 300 + '''
+<div class="abs d" style="left:64px;right:64px;top:60px">
+<div style="font-size:40px;font-weight:300;line-height:1.3">Livro decorativo, vaso de vidro com planta<br>e colar de mesa: a composição já vem pronta</div></div>''' + foot(False), h=SQ)
+J["16h-kit-feed-3"] = page(bg("k-detalhe-hd.png","center") + DARK % 300 + '''
+<div class="abs w" style="left:64px;right:64px;top:60px">
+<div style="font-size:40px;font-weight:300;line-height:1.3">Na mesa de centro, no aparador,<br>no rack ou na estante</div></div>''' + foot(), h=SQ)
+J["16h-kit-feed-4"] = page(bg("k-lateral.png","center") + foot(False), h=SQ)
+J["16h-kit-feed-5"] = page(bg("k-caixa-hd.png","center") + '''
+<div class="abs" style="left:0;right:0;bottom:0;height:300px;background:linear-gradient(rgba(40,26,18,0),rgba(40,26,18,.55))"></div>
+<div class="abs w" style="left:64px;right:64px;bottom:70px">
+<div style="font-size:40px;font-weight:300;line-height:1.3">Um presente lindo para o Natal<br>Hoje por <b style="font-weight:600">R$ 106,09</b></div></div>''' + foot(), h=SQ)
+J["16h-kit-feed-6"] = page(bg("k-contem.png","center") + foot(False), h=SQ)
+J["16h-kit-feed-7"] = page(bg("k-medidas.png","center") + foot(False), h=SQ)
 J["16h-kit-story-link"] = page(bg("k-vela.jpg","center") + DARK % 900 + '''
 <div class="abs w" style="left:80px;right:80px;top:200px">
 <div style="font-size:66px;font-weight:300;line-height:1.25">Kit pronto de decoração:<br>pra que melhor?</div>
@@ -40,7 +45,7 @@ async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch()
         for n, html in J.items():
-            h = 1920 if "story" in n else 1350
+            h = 1920 if "story" in n else 1080
             fn = os.path.join(HERE, n + ".html"); open(fn, "w").write(html)
             pg = await b.new_page(viewport={"width":1080,"height":h})
             await pg.goto("file://" + fn); await pg.wait_for_timeout(600)
