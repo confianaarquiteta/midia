@@ -6,21 +6,14 @@ O kit (anúncio): livro decorativo 27 x 17 x 6 cm + vaso de vidro com planta art
 Arte (v4, Maira 06/12): 1080x1080. 1 vela (capa "Kit pronto de decoração: pra que melhor?", letra fina) · 2 sala (o que vem no kit) · 3 caixa ("Hoje por R$ 106,09"; sem "presente de Natal") · 4 "O kit contém" (arte do anúncio) · 5 "Medidas e materiais" (arte do anúncio). Tirados o detalhe e o livro na mesa lateral. Story: só depois do ok do feed.
 Atenção: a arte "Medidas e materiais" diz colar 50 cm e vaso 20 cm com a planta; a descrição do anúncio diz 60 cm e 14 cm. A legenda não cita essas medidas.
 
-## Legenda (proposta)
-#publi Duvido que você achou que vendia isso no Mercado Livre… e ainda vem tudo pronto 🤎
+## Legenda FINAL (escrita pela Maira em 06/12)
+#publi 4 decorações num kit pronto, aprovada pela Arqui, para você não se preocupar em compor... e o melhor: por menos de R$ 110,00 hoje!
 
-É um kit de decoração com 3 peças: um livro decorativo de 27 x 17 cm, um vaso de vidro com planta artificial e um colar de mesa de contas de madeira com tassel de juta. É só montar na mesa de centro, no aparador, no rack ou na estante.
+É só montar na mesa de centro, no aparador, no rack ou na estante. Também é uma ótima opção para um presente para o Natal.
 
-E é um presente lindo para o Natal.
+Comenta QUERO que eu te mando o link. Beijo da Arqui 🤎
 
-Hoje por R$ 106,09 (o preço pode mudar).
-
-Comenta QUERO que eu te mando o link
-
-Beijo da Arqui 🤎
-
-Foto: anúncio da loja
-#kitdecorativo #mesadecentro #decoracao #presentedenatal #DicaDaArqui #confianaarquiteta
+Foto: anúncio da loja #kitdecorativo #mesadecentro #decoracao #presentedenatal #DicaDaArqui #confianaarquiteta
 
 Direct:
 Oi! Aqui está o link do kit de decoração que a Arqui escolheu 🤎
