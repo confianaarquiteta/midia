@@ -1,15 +1,31 @@
 # 06/12 (domingo) · Carrossel 4 slides · Quadro acrílico "Tudo aqui já foi uma oração" (Deliluz) · AGUARDA OK DA MAIRA
 Pedido da Maira em 05/12 ("postar amanhã"). Horário sugerido: 12h (no lugar do aparador da fila, que passa para outro dia).
 Link: https://meli.la/2AttF8F · hoje R$ 146,90 (de R$ 156,90, só 6%: desconto não é gancho) · 4,9 com 103 opiniões, +1000 vendidos · ganhos extras 20%
-Arte: 12h-quadro-feed-1 a 4 · story: 12h-quadro-story-link.jpg (espaço embaixo para a figurinha do link)
+Arte (v2, pedido da Maira 05/12): capa = foto no aparador de madeira SEM texto ("a imagem fala por si só"); 2 aparador com planta; 3 mão + "Feito à mão" + preço; 4 pampas + CTA.
+Story: 12h-quadro-story-link.jpg (espaço embaixo para a figurinha do link)
 
-#publi Tem casa que foi pedida em oração muito antes de ter a chave na mão… 🤎
+## Legenda (opção 1)
+#publi Toda casa tem uma história… e quase sempre ela começa com um pedido feito em silêncio 🤎
 
-E esse quadrinho guarda exatamente isso: "Tudo aqui já foi uma oração", escrito numa placa de cerâmica com um coraçãozinho dourado, dentro de uma caixa de acrílico de 15 x 15 cm.
+Essa frase diz tudo sem precisar de explicação. A placa é de cerâmica, feita à mão, com um coraçãozinho dourado, dentro de uma caixa de acrílico de 15 x 15 cm.
 
-Fica lindo no aparador, na estante ou no cantinho de oração… e é um presente de Natal que emociona quem acabou de conquistar a casa nova.
+Fica linda no aparador, na estante ou no cantinho de oração… e é um presente de Natal que emociona quem acabou de conquistar a casa nova.
 
-É feito à mão, então cada peça pode ter pequenas variações. Hoje sai por R$ 146,90 (o preço pode mudar).
+Hoje sai por R$ 146,90 (o preço pode mudar).
+
+Comenta QUERO que eu te mando o link
+
+Beijo da Arqui 🤎
+
+Foto: anúncio da loja
+#casanova #decoracaocomfe #quadrodecorativo #presentedenatal #DicaDaArqui #confianaarquiteta
+
+## Legenda (opção 2, mais curta)
+#publi Tem peça que a gente nem precisa explicar… 🤎
+
+Placa de cerâmica feita à mão, coraçãozinho dourado e caixa de acrílico de 15 x 15 cm. Para o aparador, a estante ou o cantinho de oração, e um presente lindo para quem acabou de mudar de casa.
+
+Hoje por R$ 146,90 (o preço pode mudar).
 
 Comenta QUERO que eu te mando o link
 
