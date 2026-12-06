@@ -1,4 +1,4 @@
-# 06/12 (domingo) · Carrossel 3 slides · Quadro acrílico "Tudo aqui já foi uma oração" (Deliluz) · AGUARDA OK DA MAIRA
+# 06/12 (domingo) · Carrossel 3 slides · Quadro acrílico "Tudo aqui já foi uma oração" (Deliluz) · APROVADO pela Maira em 05/12, agendado para 06/12 12h
 Pedido da Maira em 05/12 ("postar amanhã"). Horário sugerido: 12h (no lugar do aparador da fila, que passa para outro dia).
 Link: https://meli.la/2AttF8F · hoje R$ 146,90 (de R$ 156,90, só 6%: desconto não é gancho) · 4,9 com 103 opiniões, +1000 vendidos · ganhos extras 20%
 Arte (v3, Maira 05/12): 3 slides. 1 foto no aparador de madeira sem texto; 2 mão + "Decoração super fofa e elegante, feita em cerâmica e emoldurada em acrílico | 15 x 15 cm" (letra fina); 3 aparador com planta + "Fica linda em qualquer cantinho da sua casa". Slide do CTA removido (CTA só na legenda).
