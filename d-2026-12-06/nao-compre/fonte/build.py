@@ -36,9 +36,9 @@ J["2030-nao-5"] = item("f-porcelanato.png", 4, "Porcelanato assim na parede do q
 J["2030-nao-6"] = item("f-piso.png", 5, "Cerâmica imitando pedra", "", "Imagem ilustrativa", dark=False, pos="center bottom", g=360)
 J["2030-nao-7"] = item("f-croche.png", 6, "Jogo de banheiro de crochê", "", "Imagem ilustrativa", bottom=True, g=420)
 J["2030-nao-8"] = item("f-vasos.png", 7, "Essas decorações bregas ou chamativas demais", "", "Imagem ilustrativa", dark=False, pos="center 70%", g=360)
-J["2030-nao-9"] = BASE % (bg("u-fim.jpg") + '<div class="abs" style="inset:0;background:rgba(40,26,18,.35)"></div>' + '''<div class="abs w" style="left:80px;right:80px;top:470px;text-align:center">
-<div style="font-size:60px;font-weight:300;line-height:1.25">Conhece alguém que tem<br>algum desses em casa? 😅</div>
-</div>''' + cred("Foto: Caroline Badran / Unsplash"))
+J["2030-nao-9"] = BASE % (bg("f-arqui.jpg","center top") + '<div class="abs" style="left:0;right:0;bottom:0;height:560px;background:linear-gradient(rgba(60,30,18,0),rgba(60,30,18,.55) 40%,rgba(60,30,18,.85))"></div>' + '''<div class="abs w" style="left:72px;right:72px;bottom:110px;text-align:center">
+<div style="font-size:64px;font-weight:300;line-height:1.15">Siga a Arqui 🤎</div>
+<div style="font-size:36px;font-weight:300;line-height:1.35;margin-top:20px">Dicas e decorações para deixar<br>sua casa bonita, do jeito certo.</div></div>''' + cred("Ilustração da Arqui"))
 async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch()
