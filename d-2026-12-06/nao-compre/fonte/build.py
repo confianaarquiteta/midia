@@ -32,13 +32,13 @@ J["2030-nao-1"] = BASE % (bg("f-sofa-tapete.png","42% center") + DARK % 640 + ''
 J["2030-nao-2"] = item("f-sofa-tapete.png", 1, "Tapete felpudo e sofá de veludo", "", "Imagem ilustrativa", dark=False, pos="42% center", g=360)
 J["2030-nao-3"] = item("f-vaso.png", 2, "Capa de vaso sanitário", "", "Imagem ilustrativa", bottom=True, g=420)
 J["2030-nao-4"] = item("f-cortina.png", 3, "Cortina curta", "", "Imagem ilustrativa", g=360)
-J["2030-nao-5"] = item("f-porcelanato.png", 4, "Quarto todo de porcelanato", "", "Imagem ilustrativa", dark=False, pos="center 20%", g=360)
+J["2030-nao-5"] = item("f-porcelanato.png", 4, "Porcelanato assim na parede do quarto", "", "Imagem ilustrativa", dark=False, pos="center 20%", g=360)
 J["2030-nao-6"] = item("f-piso.png", 5, "Cerâmica imitando pedra", "", "Imagem ilustrativa", dark=False, pos="center bottom", g=360)
 J["2030-nao-7"] = item("f-croche.png", 6, "Jogo de banheiro de crochê", "", "Imagem ilustrativa", bottom=True, g=420)
-J["2030-nao-8"] = item("f-vasos.png", 7, "Kit de vasos de bazar", "", "Imagem ilustrativa", dark=False, pos="center 70%", g=360)
+J["2030-nao-8"] = item("f-vasos.png", 7, "Essas decorações bregas ou chamativas demais", "", "Imagem ilustrativa", dark=False, pos="center 70%", g=360)
 J["2030-nao-9"] = BASE % (bg("u-fim.jpg") + '<div class="abs" style="inset:0;background:rgba(40,26,18,.35)"></div>' + '''<div class="abs w" style="left:80px;right:80px;top:470px;text-align:center">
-<div style="font-size:60px;font-weight:300;line-height:1.25">Conhece alguém que tem<br>algum desses em casa? 👀</div>
-<div style="font-size:36px;font-weight:300;margin-top:36px">Manda pra ela 🤎</div></div>''' + cred("Foto: Caroline Badran / Unsplash"))
+<div style="font-size:60px;font-weight:300;line-height:1.25">Conhece alguém que tem<br>algum desses em casa? 😅</div>
+</div>''' + cred("Foto: Caroline Badran / Unsplash"))
 async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch()
