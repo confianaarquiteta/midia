@@ -26,15 +26,16 @@ def item(img, n, nome, porque, credit, dark=True, pos="center", g=440, bottom=Fa
 <div style="font-size:58px;font-weight:300;line-height:1.15">{nome}</div>
 </div>''' + cred(credit, dark))
 J = {}
-J["2030-nao-1"] = BASE % (bg("u-capa.jpg") + DARK % 520 + '''<div class="abs w" style="left:72px;right:72px;top:80px">
-<div style="font-size:66px;font-weight:300;line-height:1.2">8 coisas que a Arqui<br>não colocaria<br>na sua casa…</div></div>''' + cred("Foto: Oriol Pascual / Unsplash"))
+J["2030-nao-1"] = BASE % (bg("f-sofa-tapete.png","42% center") + DARK % 640 + '''<div class="abs w" style="left:72px;right:72px;top:80px">
+<div style="font-size:70px;font-weight:300;line-height:1.15">8 coisas que a Arqui<br>não deixaria entrar<br>na sua casa… 🤨</div>
+<div style="font-size:40px;font-weight:300;margin-top:26px;opacity:.95">(a última é a pior)</div></div>''' + cred("Imagem ilustrativa"))
 J["2030-nao-2"] = item("f-sofa-tapete.png", 1, "Tapete felpudo e sofá de veludo", "", "Imagem ilustrativa", dark=False, pos="42% center", g=360)
-J["2030-nao-3"] = item("f-cortina.png", 2, "Cortina curta", "", "Imagem ilustrativa", g=360)
-J["2030-nao-4"] = item("f-vaso.png", 3, "Capa de vaso sanitário", "", "Imagem ilustrativa", bottom=True, g=420)
-J["2030-nao-5"] = item("f-vasos.png", 4, "Kit de vasos de bazar", "", "Imagem ilustrativa", dark=False, pos="center 70%", g=360)
-J["2030-nao-6"] = item("f-croche.png", 5, "Jogo de banheiro de crochê", "", "Imagem ilustrativa", bottom=True, g=420)
-J["2030-nao-7"] = item("f-porcelanato.png", 6, "Quarto todo de porcelanato", "", "Imagem ilustrativa", dark=False, pos="center 20%", g=360)
-J["2030-nao-8"] = item("f-piso.png", 7, "Cerâmica imitando pedra", "", "Imagem ilustrativa", dark=False, pos="center bottom", g=360)
+J["2030-nao-3"] = item("f-vaso.png", 2, "Capa de vaso sanitário", "", "Imagem ilustrativa", bottom=True, g=420)
+J["2030-nao-4"] = item("f-cortina.png", 3, "Cortina curta", "", "Imagem ilustrativa", g=360)
+J["2030-nao-5"] = item("f-porcelanato.png", 4, "Quarto todo de porcelanato", "", "Imagem ilustrativa", dark=False, pos="center 20%", g=360)
+J["2030-nao-6"] = item("f-piso.png", 5, "Cerâmica imitando pedra", "", "Imagem ilustrativa", dark=False, pos="center bottom", g=360)
+J["2030-nao-7"] = item("f-croche.png", 6, "Jogo de banheiro de crochê", "", "Imagem ilustrativa", bottom=True, g=420)
+J["2030-nao-8"] = item("f-vasos.png", 7, "Kit de vasos de bazar", "", "Imagem ilustrativa", dark=False, pos="center 70%", g=360)
 J["2030-nao-9"] = BASE % (bg("u-fim.jpg") + '<div class="abs" style="inset:0;background:rgba(40,26,18,.35)"></div>' + '''<div class="abs w" style="left:80px;right:80px;top:470px;text-align:center">
 <div style="font-size:60px;font-weight:300;line-height:1.25">Conhece alguém que tem<br>algum desses em casa? 👀</div>
 <div style="font-size:36px;font-weight:300;margin-top:36px">Manda pra ela 🤎</div></div>''' + cred("Foto: Caroline Badran / Unsplash"))
