@@ -27,14 +27,16 @@ def item(img, n, nome, porque, credit, dark=True, pos="center", g=440, bottom=Fa
 <div style="font-size:36px;font-weight:300;line-height:1.35;margin-top:18px">{porque}</div></div>''' + cred(credit, dark))
 J = {}
 J["2030-nao-1"] = BASE % (bg("u-capa.jpg") + DARK % 520 + '''<div class="abs w" style="left:72px;right:72px;top:80px">
-<div style="font-size:66px;font-weight:300;line-height:1.2">6 coisas que a Arqui<br>não colocaria<br>na sua casa…</div></div>''' + cred("Foto: Oriol Pascual / Unsplash"))
+<div style="font-size:66px;font-weight:300;line-height:1.2">8 coisas que a Arqui<br>não colocaria<br>na sua casa…</div></div>''' + cred("Foto: Oriol Pascual / Unsplash"))
 J["2030-nao-2"] = item("f-tapete.png", 1, "Tapete felpudo", "Junta pó e é difícil de limpar.<br>Prefira um tapete de trama baixa.", "Imagem ilustrativa", g=600)
 J["2030-nao-3"] = item("f-cortina.png", 2, "Cortina curta", "Corta a parede e o ambiente parece mais baixo.<br>Cortina vai do teto até o chão.", "Imagem ilustrativa", g=480)
 J["2030-nao-4"] = item("f-vaso.png", 3, "Capa de vaso sanitário", "Não é higiênico: o tecido acumula umidade e sujeira.<br>Tampa limpa já resolve.", "Imagem ilustrativa", bottom=True, g=560)
 J["2030-nao-5"] = item("f-croche.png", 4, "Jogo de banheiro de crochê", "Fica úmido, junta sujeira e pesa o visual.<br>Prefira um tapete simples, que seca rápido.", "Imagem ilustrativa", bottom=True, g=560)
 J["2030-nao-6"] = item("f-sofa.png", 5, "Sofá de veludo", "Marca, pega pelo de bicho e esquenta no verão.<br>Prefira linho, sarja ou tecido técnico.", "Imagem ilustrativa", g=470)
 J["2030-nao-7"] = item("f-porcelanato.png", 6, "Quarto todo de porcelanato", "Cuidado na hora de decorar ou tentar<br>resolver a umidade… o projeto prevê esse estudo.", "Imagem ilustrativa", dark=False, pos="center 20%", g=520)
-J["2030-nao-8"] = BASE % (bg("u-fim.jpg") + '<div class="abs" style="inset:0;background:rgba(40,26,18,.35)"></div>' + '''<div class="abs w" style="left:80px;right:80px;top:470px;text-align:center">
+J["2030-nao-8"] = item("f-vasos.png", 7, "Kit de vasos de bazar", "Peças iguais e brilhantes deixam cara de vitrine.<br>Prefira 1 ou 2 peças de material natural.", "Imagem ilustrativa", dark=False, pos="center 70%", g=470)
+J["2030-nao-9"] = item("f-piso.png", 8, "Piso rústico imitando pedra", "Pesa o ambiente e envelhece rápido.<br>Prefira um piso liso, de cor neutra.", "Imagem ilustrativa", dark=False, pos="center bottom", g=470)
+J["2030-nao-10"] = BASE % (bg("u-fim.jpg") + '<div class="abs" style="inset:0;background:rgba(40,26,18,.35)"></div>' + '''<div class="abs w" style="left:80px;right:80px;top:470px;text-align:center">
 <div style="font-size:60px;font-weight:300;line-height:1.25">Conhece alguém que tem<br>algum desses em casa? 👀</div>
 <div style="font-size:36px;font-weight:300;margin-top:36px">Manda pra ela 🤎</div></div>''' + cred("Foto: Caroline Badran / Unsplash"))
 async def main():
