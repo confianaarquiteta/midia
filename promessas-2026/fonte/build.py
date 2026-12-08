@@ -12,10 +12,12 @@ def slide(img,pos,txt,cred="Imagem ilustrativa",right=False):
       f'<div class="abs" style="{al};bottom:56px;color:#fff;font-size:44px;font-weight:300;line-height:1.15;white-space:nowrap">{txt}</div>'
       f'<div class="abs" style="right:22px;top:16px;font-size:15px;font-weight:300;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.7)">{cred}</div>')
 J={
-"promessas-1":B%(bg("quarto-bagunca.jpg","center 70%")+'<div class="abs" style="inset:0;background:rgba(40,26,18,.45)"></div>'
-  '<div class="abs" style="left:70px;right:70px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.35)">'
-  '<div style="font-size:62px;font-weight:300;line-height:1.15">Qual promessa pra casa<br>ficou pra 2027? 😅</div>'
-  '<div style="font-size:32px;font-weight:300;margin-top:22px">(conta a sua nos comentários)</div></div>'),
+"promessas-1":B%('<div class="abs" style="inset:0;background:#D79A6A"></div>'
+  f'<div class="abs" style="left:-40px;top:0;width:720px;height:720px;background:url(file://{H}/arqui.jpg) center/cover"></div>'
+  '<div class="abs" style="left:420px;top:0;width:280px;height:720px;background:linear-gradient(90deg,rgba(215,154,106,0),#D79A6A)"></div>'
+  '<div class="abs" style="left:640px;right:50px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;color:#fff;text-shadow:0 2px 12px rgba(90,40,10,.35)">'
+  '<div style="font-size:50px;font-weight:300;line-height:1.18">Qual promessa pra casa ficou pra 2027? 😅</div>'
+  '<div style="font-size:28px;font-weight:300;margin-top:22px">(conta a sua nos comentários)</div></div>'),
 "promessas-2":slide("pintar-casa.jpg","center","Pintar a casa"),
 "promessas-3":slide("torneira.jpg","60% center","Trocar a torneira da cozinha"),
 "promessas-4":slide("cadeiras.jpg","center 60%","Comprar cadeiras novas"),
