@@ -18,7 +18,7 @@ J={
   '<div class="abs" style="left:640px;right:50px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;color:#fff;text-shadow:0 2px 12px rgba(90,40,10,.35)">'
   '<div style="font-size:50px;font-weight:300;line-height:1.18">Qual promessa pra casa ficou pra 2027? 😅</div>'
   '<div style="font-size:28px;font-weight:300;margin-top:22px">(conta a sua nos comentários)</div></div>'),
-"promessas-2":slide("pintar-casa.jpg","center","Pintar a casa"),
+"promessas-2":slide("pintar-casa.jpg","center 100%","Pintar a casa",right=True),
 "promessas-3":slide("torneira.jpg","60% center","Trocar a torneira da cozinha"),
 "promessas-4":slide("cadeiras.jpg","center 60%","Comprar cadeiras novas"),
 "promessas-5":slide("sofa.jpg","center 45%","Estofar o sofá"),
