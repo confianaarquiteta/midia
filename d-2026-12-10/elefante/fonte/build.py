@@ -9,8 +9,9 @@ def s(img,pos,txt,css,color,shadow):
       f'<div class="abs" style="{css};color:{color};text-shadow:{shadow};font-weight:300;white-space:nowrap">{txt}</div>')
 DK="#3B2A22"; LS="0 0 16px rgba(255,250,240,.8)"
 J={"elefante-1":s("preto.jpg","center",'<div style="font-family:Fr,serif;font-weight:600;font-size:66px">Elefante:</div><div style="font-size:36px;line-height:1.3;margin-top:44px;white-space:normal;width:300px">Representa força, sabedoria e prosperidade.</div>',"left:100px;top:120px","#2a211c","none"),
-   "elefante-2":s("bege.jpg","center top",'<div style="font-size:46px">Bege</div>',"left:70px;top:60px",DK,LS),
-   "elefante-3":s("branco.jpg","center",'<div style="font-size:46px">Off-white</div>',"right:70px;top:60px;text-align:right",DK,LS)}
+   "elefante-2":s("preto.jpg","center",'<div style="font-size:31px;line-height:1.35">Selecionei esta peça,<br>disponível em 3 cores.<br>Vai ficar linda<br>na sua casa!</div>',"left:60px;top:300px","#2a211c","none"),
+   "elefante-3":s("bege.jpg","center top",'<div style="font-size:46px">Bege</div>',"left:70px;top:60px",DK,LS),
+   "elefante-4":s("branco.jpg","center",'<div style="font-size:46px">Off-white</div>',"right:70px;top:60px;text-align:right",DK,LS)}
 async def m():
     async with async_playwright() as p:
         b=await p.chromium.launch()
