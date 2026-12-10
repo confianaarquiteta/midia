@@ -8,6 +8,8 @@ Eu gosto de mesclar a decoração dos meus clientes com itens que possuem algum 
 
 Prefiro os elefantes com design moderno, como estes que selecionei para vocês. Eles harmonizam facilmente em diversos espaços da sua casa!
 
+Tem em 3 cores: bege, preto e off-white. Escolha a que mais combina com a sua decoração 🤍🖤🤎
+
 Comenta QUERO que eu te mando o link, ou pega direto no link da bio 🔗
 
 Beijo da Arqui 🤎
