@@ -10,6 +10,8 @@ Prefiro os elefantes com design moderno, como estes que selecionei para vocês. 
 
 Tem em 3 cores: preto, bege e off-white. Escolha a que mais combina com a sua decoração 🤍🖤🤎
 
+E você, tem alguma superstição para atrair sorte em casa? Conta aqui nos comentários 👇
+
 Comenta QUERO que eu te mando o link, ou pega direto no link da bio 🔗
 
 Beijo da Arqui 🤎
