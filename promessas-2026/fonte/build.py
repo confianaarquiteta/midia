@@ -21,7 +21,7 @@ J={
   '<div style="font-size:28px;font-weight:300;margin-top:22px">(conta a sua nos comentários)</div></div>'),
 "promessas-2":slide("pintar-casa.jpg","center 100%","Pintar a casa",grad=False,top=True),
 "promessas-3":slide("torneira.jpg","60% center","Trocar a torneira da cozinha"),
-"promessas-4":slide("cadeiras.jpg","center 80%","Comprar cadeiras novas",grad=False,shadow="0 1px 12px rgba(60,35,15,.6)"),
+"promessas-4":slide("cadeiras.jpg","center","Comprar cadeiras novas",grad=False,shadow="0 1px 12px rgba(60,35,15,.6)"),
 "promessas-5":slide("sofa.jpg","center 45%","Estofar o sofá"),
 "promessas-6":slide("guarda-roupa-organizadores.jpg","center","Organizar o guarda-roupa",right=True),
 "promessas-7":slide("limpa-roupas-doacao.jpg","center","Fazer aquela limpa nas roupas pra doação"),
