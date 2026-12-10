@@ -8,8 +8,8 @@ def s(img,pos,txt,css,color,shadow):
     return B%(f'<div class="abs" style="inset:0;background:url(file://{H}/{img}) {pos}/cover"></div>'
       f'<div class="abs" style="{css};color:{color};text-shadow:{shadow};font-weight:300;white-space:nowrap">{txt}</div>')
 DK="#3B2A22"; LS="0 0 16px rgba(255,250,240,.8)"
-J={"elefante-1":s("bege.jpg","center top",'<div style="font-size:58px">Elefantes da prosperidade 🐘</div><div style="font-size:32px;margin-top:14px">Escolha a sua cor</div>',"left:70px;top:70px",DK,LS),
-   "elefante-2":s("preto.jpg","center",'<div style="font-size:46px">Preto</div>',"left:70px;top:60px","#fff","0 1px 10px rgba(0,0,0,.45)"),
+J={"elefante-1":s("preto.jpg","center",'<div style="font-size:54px">Elefante: símbolo de sorte...</div>',"left:70px;bottom:70px","#fff","0 1px 10px rgba(0,0,0,.45)"),
+   "elefante-2":s("bege.jpg","center top",'<div style="font-size:46px">Bege</div>',"left:70px;top:60px",DK,LS),
    "elefante-3":s("branco.jpg","center",'<div style="font-size:46px">Off-white</div>',"right:70px;top:60px;text-align:right",DK,LS)}
 async def m():
     async with async_playwright() as p:
